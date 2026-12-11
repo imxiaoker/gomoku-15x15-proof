@@ -1,0 +1,1885 @@
+{
+ "guide_tree_sha256": "aaae32144f8445d12ac643e2d42ee7448b0dc671bf3997ef286b1eb185b08afe",
+ "method": "Compare explicit M moves on identical Black/White stone sets under D4. All compatible alignments are permitted, including position stabilizers. An occurrence or position counts once if at least one explicit final choice differs from its printed move. Mixed outcomes, implicit strategies and unreached positions have separate counters. Numeric White leaves do not print a Black move. Global totals re-deduplicate across classes.",
+ "classes": [
+  {
+   "class": "H9",
+   "certificate_sha256": "90caf5ab5b3dcda31513e31e74d39b3028d94432d9e353cbf17255dc4d7d48ec",
+   "nodes": 428067,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 696,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 1310,
+      "explicitly_comparable": 1298,
+      "changed": 12,
+      "changed_only": 12,
+      "both_printed_and_changed": 0,
+      "printed_only": 1286,
+      "implicit_only": 0,
+      "not_explicitly_reached": 12
+     },
+     "positions": {
+      "printed": 999,
+      "explicitly_comparable": 997,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 995,
+      "implicit_only": 0,
+      "not_explicitly_reached": 2
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 2278,
+      "explicitly_comparable": 2245,
+      "changed": 4,
+      "changed_only": 0,
+      "both_printed_and_changed": 4,
+      "printed_only": 2241,
+      "implicit_only": 0,
+      "not_explicitly_reached": 33
+     },
+     "positions": {
+      "printed": 1664,
+      "explicitly_comparable": 1653,
+      "changed": 2,
+      "changed_only": 0,
+      "both_printed_and_changed": 2,
+      "printed_only": 1651,
+      "implicit_only": 0,
+      "not_explicitly_reached": 11
+     }
+    }
+   }
+  },
+  {
+   "class": "I9",
+   "certificate_sha256": "ce4fa4b66ee855035216e459fcc44c9ce76686d994d8137e348ee9ccda84a26e",
+   "nodes": 217550,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 836,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 653,
+      "explicitly_comparable": 648,
+      "changed": 12,
+      "changed_only": 12,
+      "both_printed_and_changed": 0,
+      "printed_only": 636,
+      "implicit_only": 0,
+      "not_explicitly_reached": 5
+     },
+     "positions": {
+      "printed": 544,
+      "explicitly_comparable": 541,
+      "changed": 9,
+      "changed_only": 9,
+      "both_printed_and_changed": 0,
+      "printed_only": 532,
+      "implicit_only": 0,
+      "not_explicitly_reached": 3
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 1790,
+      "explicitly_comparable": 1737,
+      "changed": 121,
+      "changed_only": 121,
+      "both_printed_and_changed": 0,
+      "printed_only": 1616,
+      "implicit_only": 0,
+      "not_explicitly_reached": 53
+     },
+     "positions": {
+      "printed": 1250,
+      "explicitly_comparable": 1211,
+      "changed": 111,
+      "changed_only": 111,
+      "both_printed_and_changed": 0,
+      "printed_only": 1100,
+      "implicit_only": 0,
+      "not_explicitly_reached": 39
+     }
+    }
+   }
+  },
+  {
+   "class": "H10",
+   "certificate_sha256": "9d3b77173657b44a3a256dd21327c48cce646865de8cb19efa001bdbc2b6f96c",
+   "nodes": 221240,
+   "root_bound": 29,
+   "white_terminal_occurrences_without_printed_black_move": 150,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 125,
+      "explicitly_comparable": 95,
+      "changed": 49,
+      "changed_only": 49,
+      "both_printed_and_changed": 0,
+      "printed_only": 46,
+      "implicit_only": 0,
+      "not_explicitly_reached": 30
+     },
+     "positions": {
+      "printed": 111,
+      "explicitly_comparable": 85,
+      "changed": 45,
+      "changed_only": 45,
+      "both_printed_and_changed": 0,
+      "printed_only": 40,
+      "implicit_only": 0,
+      "not_explicitly_reached": 26
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 1226,
+      "explicitly_comparable": 454,
+      "changed": 226,
+      "changed_only": 226,
+      "both_printed_and_changed": 0,
+      "printed_only": 228,
+      "implicit_only": 0,
+      "not_explicitly_reached": 772
+     },
+     "positions": {
+      "printed": 873,
+      "explicitly_comparable": 433,
+      "changed": 212,
+      "changed_only": 212,
+      "both_printed_and_changed": 0,
+      "printed_only": 221,
+      "implicit_only": 0,
+      "not_explicitly_reached": 440
+     }
+    }
+   }
+  },
+  {
+   "class": "I10",
+   "certificate_sha256": "80730eaf122bd1bf1b6276cf40b64713aebc167a32cba8fa9f6430dbda6992a0",
+   "nodes": 263310,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 216,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 200,
+      "explicitly_comparable": 194,
+      "changed": 18,
+      "changed_only": 18,
+      "both_printed_and_changed": 0,
+      "printed_only": 176,
+      "implicit_only": 0,
+      "not_explicitly_reached": 6
+     },
+     "positions": {
+      "printed": 196,
+      "explicitly_comparable": 190,
+      "changed": 17,
+      "changed_only": 17,
+      "both_printed_and_changed": 0,
+      "printed_only": 173,
+      "implicit_only": 0,
+      "not_explicitly_reached": 6
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 794,
+      "explicitly_comparable": 758,
+      "changed": 92,
+      "changed_only": 92,
+      "both_printed_and_changed": 0,
+      "printed_only": 666,
+      "implicit_only": 0,
+      "not_explicitly_reached": 36
+     },
+     "positions": {
+      "printed": 744,
+      "explicitly_comparable": 711,
+      "changed": 83,
+      "changed_only": 83,
+      "both_printed_and_changed": 0,
+      "printed_only": 628,
+      "implicit_only": 0,
+      "not_explicitly_reached": 33
+     }
+    }
+   }
+  },
+  {
+   "class": "J10",
+   "certificate_sha256": "b85cf8af14eb7f28a42e7b3ec041adc207e7e885109e8c3a465890c12900a574",
+   "nodes": 256231,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 137,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 132,
+      "explicitly_comparable": 131,
+      "changed": 8,
+      "changed_only": 8,
+      "both_printed_and_changed": 0,
+      "printed_only": 123,
+      "implicit_only": 0,
+      "not_explicitly_reached": 1
+     },
+     "positions": {
+      "printed": 127,
+      "explicitly_comparable": 126,
+      "changed": 7,
+      "changed_only": 7,
+      "both_printed_and_changed": 0,
+      "printed_only": 119,
+      "implicit_only": 0,
+      "not_explicitly_reached": 1
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 746,
+      "explicitly_comparable": 729,
+      "changed": 232,
+      "changed_only": 232,
+      "both_printed_and_changed": 0,
+      "printed_only": 497,
+      "implicit_only": 0,
+      "not_explicitly_reached": 17
+     },
+     "positions": {
+      "printed": 705,
+      "explicitly_comparable": 689,
+      "changed": 232,
+      "changed_only": 232,
+      "both_printed_and_changed": 0,
+      "printed_only": 457,
+      "implicit_only": 0,
+      "not_explicitly_reached": 16
+     }
+    }
+   }
+  },
+  {
+   "class": "H11",
+   "certificate_sha256": "c5bdb4df6f7a3b6c01a5419a33d84d4c43ad5efcabab78015fc663dff000617a",
+   "nodes": 171010,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 207,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 107,
+      "explicitly_comparable": 107,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 105,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 89,
+      "explicitly_comparable": 89,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 88,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 614,
+      "explicitly_comparable": 610,
+      "changed": 6,
+      "changed_only": 6,
+      "both_printed_and_changed": 0,
+      "printed_only": 604,
+      "implicit_only": 0,
+      "not_explicitly_reached": 4
+     },
+     "positions": {
+      "printed": 559,
+      "explicitly_comparable": 557,
+      "changed": 6,
+      "changed_only": 6,
+      "both_printed_and_changed": 0,
+      "printed_only": 551,
+      "implicit_only": 0,
+      "not_explicitly_reached": 2
+     }
+    }
+   }
+  },
+  {
+   "class": "I11",
+   "certificate_sha256": "4dbbc79cf6380afca252dc4d9a285a2a69fc7e8807ccf1f2e5a1187396053c74",
+   "nodes": 188657,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 367,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 116,
+      "explicitly_comparable": 116,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 116,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 102,
+      "explicitly_comparable": 102,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 102,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 639,
+      "explicitly_comparable": 639,
+      "changed": 11,
+      "changed_only": 11,
+      "both_printed_and_changed": 0,
+      "printed_only": 628,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 572,
+      "explicitly_comparable": 572,
+      "changed": 6,
+      "changed_only": 6,
+      "both_printed_and_changed": 0,
+      "printed_only": 566,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "J11",
+   "certificate_sha256": "21fff782d6bbe9870a31d21e724bf52ef6651fd017a2ec6952f6f51fd95080a5",
+   "nodes": 323910,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 409,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 136,
+      "explicitly_comparable": 136,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 136,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 125,
+      "explicitly_comparable": 125,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 125,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 886,
+      "explicitly_comparable": 886,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 885,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 825,
+      "explicitly_comparable": 825,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 824,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "K11",
+   "certificate_sha256": "d305d79cc7da976ba38f200112fe9ee858993d0f0b53e0aea997f044892ffea5",
+   "nodes": 152352,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 78,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 85,
+      "explicitly_comparable": 85,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 85,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 75,
+      "explicitly_comparable": 75,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 75,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 429,
+      "explicitly_comparable": 429,
+      "changed": 14,
+      "changed_only": 14,
+      "both_printed_and_changed": 0,
+      "printed_only": 415,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 370,
+      "explicitly_comparable": 370,
+      "changed": 14,
+      "changed_only": 14,
+      "both_printed_and_changed": 0,
+      "printed_only": 356,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "H12",
+   "certificate_sha256": "0dccea9b5d7bde7456e64e5e60e9121dc895a5116d914567dcc9bc729d4c526f",
+   "nodes": 157272,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 119,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 72,
+      "explicitly_comparable": 72,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 72,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 62,
+      "explicitly_comparable": 62,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 62,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 367,
+      "explicitly_comparable": 367,
+      "changed": 12,
+      "changed_only": 12,
+      "both_printed_and_changed": 0,
+      "printed_only": 355,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 337,
+      "explicitly_comparable": 337,
+      "changed": 9,
+      "changed_only": 9,
+      "both_printed_and_changed": 0,
+      "printed_only": 328,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "I12",
+   "certificate_sha256": "37544930c36f8395e299793da0b60f4f8195e5f7b2ad764088e6fdd0fe9db397",
+   "nodes": 169551,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 148,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 77,
+      "explicitly_comparable": 77,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 77,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 72,
+      "explicitly_comparable": 72,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 72,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 372,
+      "explicitly_comparable": 372,
+      "changed": 10,
+      "changed_only": 10,
+      "both_printed_and_changed": 0,
+      "printed_only": 362,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 344,
+      "explicitly_comparable": 344,
+      "changed": 9,
+      "changed_only": 9,
+      "both_printed_and_changed": 0,
+      "printed_only": 335,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "J12",
+   "certificate_sha256": "011d781801307b64a4eb2ff2ae703a5d83f68818f156885cffe810de8600ed7c",
+   "nodes": 162078,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 90,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 73,
+      "explicitly_comparable": 73,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 73,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 62,
+      "explicitly_comparable": 62,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 62,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 536,
+      "explicitly_comparable": 536,
+      "changed": 5,
+      "changed_only": 5,
+      "both_printed_and_changed": 0,
+      "printed_only": 531,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 473,
+      "explicitly_comparable": 473,
+      "changed": 4,
+      "changed_only": 4,
+      "both_printed_and_changed": 0,
+      "printed_only": 469,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "K12",
+   "certificate_sha256": "4024c4b646457ed77b50a8d0ee3fae3f1fae5158bef5c3c7f16b395bc5cb493c",
+   "nodes": 184897,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 100,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 77,
+      "explicitly_comparable": 77,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 77,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 69,
+      "explicitly_comparable": 69,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 69,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 432,
+      "explicitly_comparable": 432,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 430,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 373,
+      "explicitly_comparable": 373,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 371,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "H13",
+   "certificate_sha256": "d3db8029c07cec565d1fd7d23f7c4f4dde0f0ecf54dbcfce715712803224ddd5",
+   "nodes": 172697,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 187,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 51,
+      "explicitly_comparable": 51,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 51,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 48,
+      "explicitly_comparable": 48,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 48,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 368,
+      "explicitly_comparable": 368,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 367,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 343,
+      "explicitly_comparable": 343,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 342,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "I13",
+   "certificate_sha256": "dc5807fdf0412ab0d489829d1fba91be445641912c51329008f7c00e69874422",
+   "nodes": 159554,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 86,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 52,
+      "explicitly_comparable": 52,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 52,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 48,
+      "explicitly_comparable": 48,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 48,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 513,
+      "explicitly_comparable": 513,
+      "changed": 6,
+      "changed_only": 6,
+      "both_printed_and_changed": 0,
+      "printed_only": 507,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 478,
+      "explicitly_comparable": 478,
+      "changed": 5,
+      "changed_only": 5,
+      "both_printed_and_changed": 0,
+      "printed_only": 473,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "J13",
+   "certificate_sha256": "29a2f02565c10dcac9ed630171770c646d66f3f23939f34379d5e4f8e088e679",
+   "nodes": 167824,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 94,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 56,
+      "explicitly_comparable": 56,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 56,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 48,
+      "explicitly_comparable": 48,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 48,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 530,
+      "explicitly_comparable": 530,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 528,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 465,
+      "explicitly_comparable": 465,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 463,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "L12",
+   "certificate_sha256": "85b06f96328404d65adc2c3552fc430a5f6b87f2c5212ab7e4c0f0250e3644e3",
+   "nodes": 157742,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 63,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 54,
+      "explicitly_comparable": 54,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 54,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 48,
+      "explicitly_comparable": 48,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 48,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 390,
+      "explicitly_comparable": 390,
+      "changed": 10,
+      "changed_only": 10,
+      "both_printed_and_changed": 0,
+      "printed_only": 380,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 328,
+      "explicitly_comparable": 328,
+      "changed": 10,
+      "changed_only": 10,
+      "both_printed_and_changed": 0,
+      "printed_only": 318,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "K13",
+   "certificate_sha256": "ed5b6df57caa507e713babbff7234d200b455c6602e08b011092bc16eda0fe90",
+   "nodes": 168953,
+   "root_bound": 33,
+   "white_terminal_occurrences_without_printed_black_move": 86,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 53,
+      "explicitly_comparable": 53,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 53,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 48,
+      "explicitly_comparable": 48,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 48,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 575,
+      "explicitly_comparable": 575,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 575,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 507,
+      "explicitly_comparable": 507,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 507,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "H14",
+   "certificate_sha256": "7aa6d3c0d35c56bad193e00f19f73fc687d624aa95a2c702a9f9eed7315f5574",
+   "nodes": 145125,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 55,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 38,
+      "explicitly_comparable": 38,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 38,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 35,
+      "explicitly_comparable": 35,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 35,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 329,
+      "explicitly_comparable": 329,
+      "changed": 4,
+      "changed_only": 4,
+      "both_printed_and_changed": 0,
+      "printed_only": 325,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 287,
+      "explicitly_comparable": 287,
+      "changed": 4,
+      "changed_only": 4,
+      "both_printed_and_changed": 0,
+      "printed_only": 283,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "I14",
+   "certificate_sha256": "a4e891d067fd9ac2eb6618feb96c5fbabc3d1b0789cbeca6f8274c6bcd9e57f0",
+   "nodes": 163595,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 38,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 35,
+      "explicitly_comparable": 35,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 35,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 32,
+      "explicitly_comparable": 32,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 32,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 342,
+      "explicitly_comparable": 342,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 340,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 300,
+      "explicitly_comparable": 300,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 298,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "J14",
+   "certificate_sha256": "f3893968d216021f8a9a281eea99f60bbfc22fa5e7d46495072dfa14f0fefc69",
+   "nodes": 153515,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 50,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 36,
+      "explicitly_comparable": 36,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 36,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 33,
+      "explicitly_comparable": 33,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 33,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 358,
+      "explicitly_comparable": 358,
+      "changed": 3,
+      "changed_only": 3,
+      "both_printed_and_changed": 0,
+      "printed_only": 355,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 310,
+      "explicitly_comparable": 310,
+      "changed": 3,
+      "changed_only": 3,
+      "both_printed_and_changed": 0,
+      "printed_only": 307,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "L13",
+   "certificate_sha256": "2927ba8f21068e2ae7b61fe3d94611329906846c20f2c41a2ead62ca0beb27df",
+   "nodes": 147020,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 43,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 45,
+      "explicitly_comparable": 45,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 43,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 42,
+      "explicitly_comparable": 42,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 40,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 371,
+      "explicitly_comparable": 363,
+      "changed": 4,
+      "changed_only": 4,
+      "both_printed_and_changed": 0,
+      "printed_only": 359,
+      "implicit_only": 0,
+      "not_explicitly_reached": 8
+     },
+     "positions": {
+      "printed": 319,
+      "explicitly_comparable": 311,
+      "changed": 4,
+      "changed_only": 4,
+      "both_printed_and_changed": 0,
+      "printed_only": 307,
+      "implicit_only": 0,
+      "not_explicitly_reached": 8
+     }
+    }
+   }
+  },
+  {
+   "class": "K14",
+   "certificate_sha256": "c4330d9c33de57248b91078a2a3e64886a8e3e3a307d4b478a7a2493e7a332f3",
+   "nodes": 155439,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 52,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 43,
+      "explicitly_comparable": 43,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 43,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 38,
+      "explicitly_comparable": 38,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 38,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 375,
+      "explicitly_comparable": 375,
+      "changed": 9,
+      "changed_only": 9,
+      "both_printed_and_changed": 0,
+      "printed_only": 366,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 315,
+      "explicitly_comparable": 315,
+      "changed": 9,
+      "changed_only": 9,
+      "both_printed_and_changed": 0,
+      "printed_only": 306,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "H15",
+   "certificate_sha256": "defd0f368917e179dc6f70505491dd477874bc0dda3c33ca1720020541ffb415",
+   "nodes": 146208,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 48,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 28,
+      "explicitly_comparable": 28,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 28,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 24,
+      "explicitly_comparable": 24,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 24,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 317,
+      "explicitly_comparable": 317,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 317,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 279,
+      "explicitly_comparable": 279,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 279,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "I15",
+   "certificate_sha256": "715a21e0553f4586eaaa1ec995e2e6ac44a47b16e9091c464e270a260504eb30",
+   "nodes": 150592,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 56,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 26,
+      "explicitly_comparable": 26,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 26,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 23,
+      "explicitly_comparable": 23,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 23,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 331,
+      "explicitly_comparable": 331,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 329,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 288,
+      "explicitly_comparable": 288,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 286,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "J15",
+   "certificate_sha256": "9aab4377a68acaada7f6ef5506faca509365b845e004d12c22ecb25f665b7913",
+   "nodes": 140075,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 43,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 31,
+      "explicitly_comparable": 31,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 31,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 27,
+      "explicitly_comparable": 27,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 27,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 343,
+      "explicitly_comparable": 343,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 342,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 295,
+      "explicitly_comparable": 295,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 294,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "L14",
+   "certificate_sha256": "b0a656e9dd8e9fe2529148723ff093660ff2a340f0bb7d0771f14de92277ddb7",
+   "nodes": 138724,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 56,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 36,
+      "explicitly_comparable": 36,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 36,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 34,
+      "explicitly_comparable": 34,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 34,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 335,
+      "explicitly_comparable": 335,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 335,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 299,
+      "explicitly_comparable": 299,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 299,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "K15",
+   "certificate_sha256": "81586947b02e202a34e4ea9045175caa97bb3eb0ca92ca3bbcbab4619ade2a64",
+   "nodes": 147084,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 42,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 31,
+      "explicitly_comparable": 31,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 31,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 27,
+      "explicitly_comparable": 27,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 27,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 343,
+      "explicitly_comparable": 343,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 342,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 295,
+      "explicitly_comparable": 295,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 294,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "M14",
+   "certificate_sha256": "39a3a26a91bd4eb604806a836c00ec4dce95b230b03c526accfa1afe99d7acd2",
+   "nodes": 140191,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 32,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 29,
+      "explicitly_comparable": 29,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 29,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 28,
+      "explicitly_comparable": 28,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 28,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 302,
+      "explicitly_comparable": 302,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 301,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 277,
+      "explicitly_comparable": 277,
+      "changed": 1,
+      "changed_only": 1,
+      "both_printed_and_changed": 0,
+      "printed_only": 276,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "L15",
+   "certificate_sha256": "5d60a4954157aa11fffe9376f6e7ff7709db2d51fa1899d65208ab155e3ca4a6",
+   "nodes": 146951,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 38,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 30,
+      "explicitly_comparable": 30,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 30,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 26,
+      "explicitly_comparable": 26,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 26,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 318,
+      "explicitly_comparable": 318,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 318,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 283,
+      "explicitly_comparable": 283,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 283,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "N14",
+   "certificate_sha256": "6d3c91fc89ffb73b2d06b8e2dc90b067051c1084e909178a70b6d0db2917d41c",
+   "nodes": 134753,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 20,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 24,
+      "explicitly_comparable": 24,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 24,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 24,
+      "explicitly_comparable": 24,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 24,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 267,
+      "explicitly_comparable": 267,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 265,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 259,
+      "explicitly_comparable": 259,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 257,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "M15",
+   "certificate_sha256": "cadd75908bb9c8d309a4a085ac0fb184136878d878fa4501f299c97ce0d974b1",
+   "nodes": 131820,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 27,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 23,
+      "explicitly_comparable": 23,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 23,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 21,
+      "explicitly_comparable": 21,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 21,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 288,
+      "explicitly_comparable": 288,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 286,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 269,
+      "explicitly_comparable": 269,
+      "changed": 2,
+      "changed_only": 2,
+      "both_printed_and_changed": 0,
+      "printed_only": 267,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "N15",
+   "certificate_sha256": "d72f27146e693c21ffc208ed352fb08490aedead67e7086cac9dae8b43942b3f",
+   "nodes": 117985,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 21,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 20,
+      "explicitly_comparable": 20,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 20,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 19,
+      "explicitly_comparable": 19,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 19,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 261,
+      "explicitly_comparable": 261,
+      "changed": 5,
+      "changed_only": 5,
+      "both_printed_and_changed": 0,
+      "printed_only": 256,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 253,
+      "explicitly_comparable": 253,
+      "changed": 5,
+      "changed_only": 5,
+      "both_printed_and_changed": 0,
+      "printed_only": 248,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "O15",
+   "certificate_sha256": "306e0f233ae5925bb8b3147b8d9ed40781079e25efa0ad6956df53065fac3a2a",
+   "nodes": 130472,
+   "root_bound": 31,
+   "white_terminal_occurrences_without_printed_black_move": 19,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 18,
+      "explicitly_comparable": 18,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 18,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 17,
+      "explicitly_comparable": 17,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 17,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 260,
+      "explicitly_comparable": 260,
+      "changed": 7,
+      "changed_only": 7,
+      "both_printed_and_changed": 0,
+      "printed_only": 253,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 254,
+      "explicitly_comparable": 254,
+      "changed": 7,
+      "changed_only": 7,
+      "both_printed_and_changed": 0,
+      "printed_only": 247,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  },
+  {
+   "class": "M13",
+   "certificate_sha256": "c4987ec3776a19981594ae3ce9e2a0a28797a1237389dce09197e2c1e75b8985",
+   "nodes": 149693,
+   "root_bound": 23,
+   "white_terminal_occurrences_without_printed_black_move": 35,
+   "counts": {
+    "parents": {
+     "occurrences": {
+      "printed": 32,
+      "explicitly_comparable": 32,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 32,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 30,
+      "explicitly_comparable": 30,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 30,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    },
+    "leaves": {
+     "occurrences": {
+      "printed": 332,
+      "explicitly_comparable": 332,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 332,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     },
+     "positions": {
+      "printed": 294,
+      "explicitly_comparable": 294,
+      "changed": 0,
+      "changed_only": 0,
+      "both_printed_and_changed": 0,
+      "printed_only": 294,
+      "implicit_only": 0,
+      "not_explicitly_reached": 0
+     }
+    }
+   }
+  }
+ ],
+ "totals": {
+  "parents": {
+   "global_changed_positions": 78,
+   "global_changed_only_positions": 55,
+   "global_mixed_positions": 23,
+   "sum_class_changed_positions": 83,
+   "changed_occurrences": 103,
+   "mixed_occurrences": 0,
+   "printed_occurrences": 3954,
+   "comparable_occurrences": 3900
+  },
+  "leaves": {
+   "global_changed_positions": 702,
+   "global_changed_only_positions": 561,
+   "global_mixed_positions": 141,
+   "sum_class_changed_positions": 752,
+   "changed_occurrences": 798,
+   "mixed_occurrences": 4,
+   "printed_occurrences": 18957,
+   "comparable_occurrences": 18034
+  }
+ },
+ "parent_leaf_changed_position_overlap": 0,
+ "white_terminal_occurrences_without_printed_black_move": 4744
+}

@@ -1,0 +1,7 @@
+sha256 b0a656e9dd8e9fe2529148723ff093660ff2a340f0bb7d0771f14de92277ddb7
+bytes 3506973
+root side=black black=1 white=1 vcf_cap=10
+nodes 138724 b_move=138724 b_five=0 b_vcf=0 w_node=0
+refs 154131 symmetric=49 revisits=15407
+replies 29879136 explicit=154130 imm=13707197 null=15009469 vcf=62526 def=945814
+ACCEPT root_bound=31

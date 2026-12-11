@@ -1,0 +1,495 @@
+{
+ "note": "All three checkers accepted every class certificate with byte-identical output (certificates/expected/). C and Rust: wall seconds in a Linux x86-64 container; Python: CPU seconds under Windows on an Intel Core Ultra 9 285H. null = time not recorded.",
+ "classes": [
+  {
+   "class": "H9",
+   "sha256": "90caf5ab5b3dcda31513e31e74d39b3028d94432d9e353cbf17255dc4d7d48ec",
+   "bytes": 9892345,
+   "nodes": 428067,
+   "white_replies_in_class": 4,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 864,
+    "Rust_linux": null,
+    "Python_windows_cpu": 10938.8
+   }
+  },
+  {
+   "class": "I9",
+   "sha256": "ce4fa4b66ee855035216e459fcc44c9ce76686d994d8137e348ee9ccda84a26e",
+   "bytes": 5649184,
+   "nodes": 217550,
+   "white_replies_in_class": 4,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 1061,
+    "Rust_linux": 81,
+    "Python_windows_cpu": 12670.0
+   }
+  },
+  {
+   "class": "H10",
+   "sha256": "9d3b77173657b44a3a256dd21327c48cce646865de8cb19efa001bdbc2b6f96c",
+   "bytes": 4894267,
+   "nodes": 221240,
+   "white_replies_in_class": 4,
+   "root_bound": 29,
+   "result": "ACCEPT root_bound=29",
+   "seconds": {
+    "C_linux": null,
+    "Rust_linux": null,
+    "Python_windows_cpu": 5438.4
+   }
+  },
+  {
+   "class": "I10",
+   "sha256": "80730eaf122bd1bf1b6276cf40b64713aebc167a32cba8fa9f6430dbda6992a0",
+   "bytes": 5840290,
+   "nodes": 263310,
+   "white_replies_in_class": 8,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 692,
+    "Rust_linux": 48,
+    "Python_windows_cpu": 8814.0
+   }
+  },
+  {
+   "class": "J10",
+   "sha256": "b85cf8af14eb7f28a42e7b3ec041adc207e7e885109e8c3a465890c12900a574",
+   "bytes": 5751537,
+   "nodes": 256231,
+   "white_replies_in_class": 4,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 448,
+    "Rust_linux": 32,
+    "Python_windows_cpu": 5724.5
+   }
+  },
+  {
+   "class": "H11",
+   "sha256": "c5bdb4df6f7a3b6c01a5419a33d84d4c43ad5efcabab78015fc663dff000617a",
+   "bytes": 4265518,
+   "nodes": 171010,
+   "white_replies_in_class": 4,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 576,
+    "Rust_linux": 41,
+    "Python_windows_cpu": 8676.1
+   }
+  },
+  {
+   "class": "I11",
+   "sha256": "4dbbc79cf6380afca252dc4d9a285a2a69fc7e8807ccf1f2e5a1187396053c74",
+   "bytes": 4353030,
+   "nodes": 188657,
+   "white_replies_in_class": 8,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 558,
+    "Rust_linux": 40,
+    "Python_windows_cpu": 6733.4
+   }
+  },
+  {
+   "class": "J11",
+   "sha256": "21fff782d6bbe9870a31d21e724bf52ef6651fd017a2ec6952f6f51fd95080a5",
+   "bytes": 6328855,
+   "nodes": 323910,
+   "white_replies_in_class": 8,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 440,
+    "Rust_linux": 34,
+    "Python_windows_cpu": 6761.7
+   }
+  },
+  {
+   "class": "K11",
+   "sha256": "d305d79cc7da976ba38f200112fe9ee858993d0f0b53e0aea997f044892ffea5",
+   "bytes": 3874049,
+   "nodes": 152352,
+   "white_replies_in_class": 4,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 420,
+    "Rust_linux": 31,
+    "Python_windows_cpu": 5498.3
+   }
+  },
+  {
+   "class": "H12",
+   "sha256": "0dccea9b5d7bde7456e64e5e60e9121dc895a5116d914567dcc9bc729d4c526f",
+   "bytes": 4006959,
+   "nodes": 157272,
+   "white_replies_in_class": 4,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 271,
+    "Rust_linux": 22,
+    "Python_windows_cpu": 4258.4
+   }
+  },
+  {
+   "class": "I12",
+   "sha256": "37544930c36f8395e299793da0b60f4f8195e5f7b2ad764088e6fdd0fe9db397",
+   "bytes": 4388950,
+   "nodes": 169551,
+   "white_replies_in_class": 8,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 362,
+    "Rust_linux": 26,
+    "Python_windows_cpu": 5509.2
+   }
+  },
+  {
+   "class": "J12",
+   "sha256": "011d781801307b64a4eb2ff2ae703a5d83f68818f156885cffe810de8600ed7c",
+   "bytes": 3985543,
+   "nodes": 162078,
+   "white_replies_in_class": 8,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 282,
+    "Rust_linux": 21,
+    "Python_windows_cpu": 4366.4
+   }
+  },
+  {
+   "class": "K12",
+   "sha256": "4024c4b646457ed77b50a8d0ee3fae3f1fae5158bef5c3c7f16b395bc5cb493c",
+   "bytes": 4570057,
+   "nodes": 184897,
+   "white_replies_in_class": 8,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 356,
+    "Rust_linux": 26,
+    "Python_windows_cpu": 4907.6
+   }
+  },
+  {
+   "class": "H13",
+   "sha256": "d3db8029c07cec565d1fd7d23f7c4f4dde0f0ecf54dbcfce715712803224ddd5",
+   "bytes": 4390505,
+   "nodes": 172697,
+   "white_replies_in_class": 4,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 352,
+    "Rust_linux": 26,
+    "Python_windows_cpu": 4687.3
+   }
+  },
+  {
+   "class": "I13",
+   "sha256": "dc5807fdf0412ab0d489829d1fba91be445641912c51329008f7c00e69874422",
+   "bytes": 4061759,
+   "nodes": 159554,
+   "white_replies_in_class": 8,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 326,
+    "Rust_linux": 24,
+    "Python_windows_cpu": 4520.7
+   }
+  },
+  {
+   "class": "J13",
+   "sha256": "29a2f02565c10dcac9ed630171770c646d66f3f23939f34379d5e4f8e088e679",
+   "bytes": 4160812,
+   "nodes": 167824,
+   "white_replies_in_class": 8,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 341,
+    "Rust_linux": 25,
+    "Python_windows_cpu": 4719.1
+   }
+  },
+  {
+   "class": "L12",
+   "sha256": "85b06f96328404d65adc2c3552fc430a5f6b87f2c5212ab7e4c0f0250e3644e3",
+   "bytes": 3967924,
+   "nodes": 157742,
+   "white_replies_in_class": 4,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 299,
+    "Rust_linux": 22,
+    "Python_windows_cpu": 4710.0
+   }
+  },
+  {
+   "class": "K13",
+   "sha256": "ed5b6df57caa507e713babbff7234d200b455c6602e08b011092bc16eda0fe90",
+   "bytes": 4132528,
+   "nodes": 168953,
+   "white_replies_in_class": 8,
+   "root_bound": 33,
+   "result": "ACCEPT root_bound=33",
+   "seconds": {
+    "C_linux": 329,
+    "Rust_linux": 28,
+    "Python_windows_cpu": 5148.0
+   }
+  },
+  {
+   "class": "H14",
+   "sha256": "7aa6d3c0d35c56bad193e00f19f73fc687d624aa95a2c702a9f9eed7315f5574",
+   "bytes": 3538937,
+   "nodes": 145125,
+   "white_replies_in_class": 4,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 235,
+    "Rust_linux": 20,
+    "Python_windows_cpu": 3636.4
+   }
+  },
+  {
+   "class": "I14",
+   "sha256": "a4e891d067fd9ac2eb6618feb96c5fbabc3d1b0789cbeca6f8274c6bcd9e57f0",
+   "bytes": 3999014,
+   "nodes": 163595,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 327,
+    "Rust_linux": 29,
+    "Python_windows_cpu": 4705.8
+   }
+  },
+  {
+   "class": "J14",
+   "sha256": "f3893968d216021f8a9a281eea99f60bbfc22fa5e7d46495072dfa14f0fefc69",
+   "bytes": 3815322,
+   "nodes": 153515,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 283,
+    "Rust_linux": 24,
+    "Python_windows_cpu": 3717.1
+   }
+  },
+  {
+   "class": "L13",
+   "sha256": "2927ba8f21068e2ae7b61fe3d94611329906846c20f2c41a2ead62ca0beb27df",
+   "bytes": 3811495,
+   "nodes": 147020,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 325,
+    "Rust_linux": 26,
+    "Python_windows_cpu": 4283.8
+   }
+  },
+  {
+   "class": "K14",
+   "sha256": "c4330d9c33de57248b91078a2a3e64886a8e3e3a307d4b478a7a2493e7a332f3",
+   "bytes": 3884849,
+   "nodes": 155439,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 293,
+    "Rust_linux": 22,
+    "Python_windows_cpu": 3861.8
+   }
+  },
+  {
+   "class": "H15",
+   "sha256": "defd0f368917e179dc6f70505491dd477874bc0dda3c33ca1720020541ffb415",
+   "bytes": 3519850,
+   "nodes": 146208,
+   "white_replies_in_class": 4,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 258,
+    "Rust_linux": 22,
+    "Python_windows_cpu": 3400.6
+   }
+  },
+  {
+   "class": "I15",
+   "sha256": "715a21e0553f4586eaaa1ec995e2e6ac44a47b16e9091c464e270a260504eb30",
+   "bytes": 3710178,
+   "nodes": 150592,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 288,
+    "Rust_linux": 23,
+    "Python_windows_cpu": 3811.7
+   }
+  },
+  {
+   "class": "J15",
+   "sha256": "9aab4377a68acaada7f6ef5506faca509365b845e004d12c22ecb25f665b7913",
+   "bytes": 3542675,
+   "nodes": 140075,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 294,
+    "Rust_linux": 24,
+    "Python_windows_cpu": 3829.8
+   }
+  },
+  {
+   "class": "L14",
+   "sha256": "b0a656e9dd8e9fe2529148723ff093660ff2a340f0bb7d0771f14de92277ddb7",
+   "bytes": 3506973,
+   "nodes": 138724,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 312,
+    "Rust_linux": 24,
+    "Python_windows_cpu": 3955.0
+   }
+  },
+  {
+   "class": "K15",
+   "sha256": "81586947b02e202a34e4ea9045175caa97bb3eb0ca92ca3bbcbab4619ade2a64",
+   "bytes": 3639288,
+   "nodes": 147084,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 309,
+    "Rust_linux": 22,
+    "Python_windows_cpu": 4746.3
+   }
+  },
+  {
+   "class": "M14",
+   "sha256": "39a3a26a91bd4eb604806a836c00ec4dce95b230b03c526accfa1afe99d7acd2",
+   "bytes": 3485998,
+   "nodes": 140191,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 331,
+    "Rust_linux": 23,
+    "Python_windows_cpu": 5785.6
+   }
+  },
+  {
+   "class": "L15",
+   "sha256": "5d60a4954157aa11fffe9376f6e7ff7709db2d51fa1899d65208ab155e3ca4a6",
+   "bytes": 3556919,
+   "nodes": 146951,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 251,
+    "Rust_linux": 22,
+    "Python_windows_cpu": 5730.1
+   }
+  },
+  {
+   "class": "N14",
+   "sha256": "6d3c91fc89ffb73b2d06b8e2dc90b067051c1084e909178a70b6d0db2917d41c",
+   "bytes": 3368936,
+   "nodes": 134753,
+   "white_replies_in_class": 4,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 254,
+    "Rust_linux": 22,
+    "Python_windows_cpu": 6265.8
+   }
+  },
+  {
+   "class": "M15",
+   "sha256": "cadd75908bb9c8d309a4a085ac0fb184136878d878fa4501f299c97ce0d974b1",
+   "bytes": 3304126,
+   "nodes": 131820,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 252,
+    "Rust_linux": 21,
+    "Python_windows_cpu": 6844.6
+   }
+  },
+  {
+   "class": "N15",
+   "sha256": "d72f27146e693c21ffc208ed352fb08490aedead67e7086cac9dae8b43942b3f",
+   "bytes": 3035273,
+   "nodes": 117985,
+   "white_replies_in_class": 8,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 239,
+    "Rust_linux": 19,
+    "Python_windows_cpu": 7623.7
+   }
+  },
+  {
+   "class": "O15",
+   "sha256": "306e0f233ae5925bb8b3147b8d9ed40781079e25efa0ad6956df53065fac3a2a",
+   "bytes": 3177213,
+   "nodes": 130472,
+   "white_replies_in_class": 4,
+   "root_bound": 31,
+   "result": "ACCEPT root_bound=31",
+   "seconds": {
+    "C_linux": 236,
+    "Rust_linux": 21,
+    "Python_windows_cpu": 7975.3
+   }
+  },
+  {
+   "class": "M13",
+   "sha256": "c4987ec3776a19981594ae3ce9e2a0a28797a1237389dce09197e2c1e75b8985",
+   "bytes": 3762993,
+   "nodes": 149693,
+   "white_replies_in_class": 4,
+   "root_bound": 23,
+   "result": "ACCEPT root_bound=23",
+   "seconds": {
+    "C_linux": 290,
+    "Rust_linux": null,
+    "Python_windows_cpu": 3943.3
+   }
+  }
+ ]
+}
