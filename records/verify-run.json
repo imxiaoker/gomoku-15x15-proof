@@ -1,0 +1,19 @@
+{
+ "note": "One run of tools/verify.py with the Rust checker and four parallel jobs, on a release folder of version 2.0 whose certificates, checkers and expected outputs are byte-identical to these; its copy of tools/verify.py differed only in a printed time estimate. Memory is the peak memory committed by all processes of the run together, measured as one Windows job; the largest working set of a single process is given separately. A later run on the same machine, made by a reviewer of the release, took 1,194 s in all, of which 105 s to assemble and 835 s to check the empty-board certificate, and ended with status 0.",
+ "platform": {
+  "cpu": "Intel Core Ultra 9 285H",
+  "ram_bytes": 68719476736,
+  "os": "Windows 10 Pro for Workstations 10.0.19045"
+ },
+ "command": "python tools/verify.py --checker rust --jobs 4",
+ "python": "CPython 3.12.10",
+ "exit_status": 0,
+ "result": "VERIFIED; empty-board certificate ACCEPT root_bound=33",
+ "wall_seconds": 762.4,
+ "assembly_seconds": 80,
+ "empty_board_check_seconds": 540,
+ "cpu_seconds_all_processes": 1147.0,
+ "peak_committed_bytes_all_processes": 5437022208,
+ "largest_single_process_peak_working_set_bytes": 5124640768,
+ "processes": 46
+}

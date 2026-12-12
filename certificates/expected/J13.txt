@@ -1,7 +1,7 @@
-sha256 29a2f02565c10dcac9ed630171770c646d66f3f23939f34379d5e4f8e088e679
-bytes 4160812
+sha256 feda6e6de8da7b7a655e21ac5db23711206efbb45d3a64c09eaacfb2a79d9520
+bytes 4149683
 root side=black black=1 white=1 vcf_cap=10
-nodes 167824 b_move=167824 b_five=0 b_vcf=0 w_node=0
-refs 182327 symmetric=516 revisits=14503
-replies 36084662 explicit=182326 imm=16509414 null=18128939 vcf=75965 def=1188018
-ACCEPT root_bound=33
+nodes 166595 b_move=166595 b_five=0 b_vcf=0 w_node=0
+refs 181046 symmetric=514 revisits=14451
+replies 35832686 explicit=181045 imm=16399746 null=17969969 vcf=74244 def=1207682
+ACCEPT root_bound=31

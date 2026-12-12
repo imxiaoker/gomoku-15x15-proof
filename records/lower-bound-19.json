@@ -1,0 +1,100 @@
+{
+ "note": "Runs of the three programs for the lower bound N >= 19 (paper, Section 8.2) on one machine. The JavaScript programs were run on files identical to those in lower-bound/lb19/. Peak memory is the peak working set of the process. All three programs print the failing-set counts below; lb19_check.js and lb19_verify.rs also print the requirement counts, while lb19_crosscheck.js builds smaller families with the same failing sets.",
+ "platform": {
+  "cpu": "Intel Core Ultra 9 285H",
+  "ram_bytes": 68719476736,
+  "os": "Windows 10 Pro for Workstations 10.0.19045"
+ },
+ "programs": {
+  "lower-bound/lb19/lb19_check.js": {
+   "sha256": "c26c2fd5b6dcf6b428103c047dc38cd721c15d0f7804452287e39b88151e45b3",
+   "runtime": "Node.js v24.18.0",
+   "command": "node lb19_check.js",
+   "exit_status": 0,
+   "wall_seconds": 26.5,
+   "cpu_seconds": 26.8,
+   "peak_memory_bytes": 515440640,
+   "last_line": "PASS: White can prevent Black from winning with nine stones. N >= 19."
+  },
+  "lower-bound/lb19/lb19_crosscheck.js": {
+   "sha256": "b2b830b25cdca984632e9f4dce1110d5be6f507e37f61d92ea6bc44b3b5831aa",
+   "runtime": "Node.js v24.18.0",
+   "command": "node lb19_crosscheck.js",
+   "exit_status": 0,
+   "wall_seconds": 24.2,
+   "cpu_seconds": 25.5,
+   "peak_memory_bytes": 686374912,
+   "last_record": "PASS: the alternate construction and all seven adjacent replies passed."
+  },
+  "lower-bound/lb19/lb19_verify.rs": {
+   "sha256": "e6711c4cba3746bd8044f7dce11b95ee9ffa25149be95e854c732b79f15e0d24",
+   "compiler": "rustc 1.100.1 (host x86_64-pc-windows-gnu)",
+   "build": "rustc -O -D warnings lb19_verify.rs",
+   "runs": {
+    "full": {
+     "command": "lb19_verify",
+     "exit_status": 0,
+     "wall_seconds": 32.9,
+     "peak_memory_bytes": 254361600,
+     "last_line": "PASS: N >= 19"
+    },
+    "control": {
+     "command": "lb19_verify --white-passes-first",
+     "exit_status": 1,
+     "wall_seconds": 29.2,
+     "peak_memory_bytes": 253878272,
+     "last_line": "FAIL: with --white-passes-first (w_1 = PASS), 8 Black b_2 replies defeat White (e.g. b_2 = (-1, -1))"
+    }
+   }
+  }
+ },
+ "counts": {
+  "requirements_up_to_translation": {
+   "after_w7": {
+    "sets_A": 1588,
+    "requirements": 2460
+   },
+   "after_w6": {
+    "sets_A": 28666,
+    "requirements": 60156
+   },
+   "after_w5": {
+    "sets_A": 107149,
+    "requirements": 815736
+   }
+  },
+  "failing_sets": [
+   {
+    "before": "w5",
+    "candidates": 266262,
+    "failing": 32228,
+    "failing_up_to_translation_only": 255759
+   },
+   {
+    "before": "w4",
+    "candidates": 22155,
+    "failing": 1718,
+    "failing_up_to_translation_only": 13072
+   },
+   {
+    "before": "w3",
+    "candidates": 1047,
+    "failing": 34,
+    "failing_up_to_translation_only": 214
+   },
+   {
+    "before": "w2",
+    "candidates": 12,
+    "failing": 2,
+    "failing_up_to_translation_only": 4
+   },
+   {
+    "before": "w1",
+    "candidates": 1,
+    "failing": 0,
+    "failing_up_to_translation_only": 0
+   }
+  ],
+  "classes": "candidates and failing sets up to translation and the eight symmetries of the square unless stated"
+ }
+}

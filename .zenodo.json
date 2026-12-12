@@ -1,5 +1,5 @@
 {
-  "title": "Certificates and checkers for: A Machine-Checkable Proof That Black Wins 15×15 Freestyle Gomoku Within 35 Plies",
+  "title": "Certificates and checkers for: A Machine-Checkable Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies",
   "upload_type": "software",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -9,7 +9,7 @@
       "affiliation": "School of Big Data, Jiangxi Institute of Fashion Technology"
     }
   ],
-  "description": "<p>Certificates, checkers, test corpus and records accompanying the paper by Peixu Yan, <em>A Machine-Checkable Proof That Black Wins 15×15 Freestyle Gomoku Within 35 Plies</em> (2026).</p><p>The certificates prove that in freestyle gomoku on the 15×15 board (five or more in a row wins, no forbidden moves, no opening restrictions) Black, moving first, can force a win within 35 plies against every defence. They are checked by three checkers written in C, Python and Rust; VERIFY.md explains how to check them. The folder also contains the rules document and the certificate specification, the program for the lower bound N ≥ 13, and the records behind the paper's tables.</p><p>Code (checkers, tools, lower-bound program, test harness) is released under the MIT licence; certificates, expected outputs, records, test corpus and documents under CC BY 4.0.</p>",
+  "description": "<p>Certificates, checkers, test corpus and records accompanying the paper by Peixu Yan, <em>A Machine-Checkable Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies</em> (2026).</p><p>Code (checkers, tools, lower-bound programs, test harness) is released under the MIT licence; certificates, expected outputs, records, test corpus and documents under CC BY 4.0.</p><p>The certificates prove that in freestyle gomoku on the 15×15 board (five or more in a row wins, no forbidden moves, no opening restrictions) Black, moving first, can force a win within 33 plies against every defence. The 35 class certificates are checked by three checkers written in C, Python and Rust, and the assembled empty-board certificate by the C and Rust checkers; VERIFY.md explains how to check them. The folder also contains the rules document and the certificate specification, the programs for the lower bounds N ≥ 13 and N ≥ 19, and the records behind the paper's tables.</p><p>Version 2.0 lowers the upper bound of version 1.0 from 35 to 33 plies and raises the lower bound from 13 to 19; README.md lists what changed.</p>",
   "keywords": [
     "gomoku",
     "solved games",

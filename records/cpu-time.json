@@ -1,5 +1,5 @@
 {
- "units": "CPU seconds (user + kernel) under Windows, per class and stage, up to the first release of the class certificate. Stages: leaves = leaf tasks; parents = inner Black nodes and joining; extra_white = runs dedicated to White replies missing from the guiding tree; mixed_or_other = runs that did several of these at once, and assembly; standalone_validation = separate checks. null = not recorded separately (contained in mixed_or_other or not recorded).",
+ "units": "CPU seconds (user + kernel) under Windows, per class and stage, up to the first release of the class certificate. Stages: leaves = leaf tasks; parents = inner Black nodes and joining; extra_white = runs dedicated to White replies missing from the guiding tree; mixed_or_other = runs that did several of these at once, and assembly; standalone_validation = separate checks. null = not recorded separately (contained in mixed_or_other or not recorded). lowering_to_31_cpu_s = CPU seconds of the later search that lowered the classes with root bound 33 to 31 (zero for the classes kept unchanged), by kind of work.",
  "machine": {
   "cpu": "Intel(R) Core(TM) Ultra 9 285H",
   "cores": 16,
@@ -10,7 +10,7 @@
  "classes": [
   {
    "class": "H9",
-   "certificate_sha256": "90caf5ab5b3dcda31513e31e74d39b3028d94432d9e353cbf17255dc4d7d48ec",
+   "certificate_sha256": "cef6361d6c146cab38f983f2ed25aa2c7960299c1eeb248c46d9a7edfd4d1969",
    "stage_cpu_s": {
     "leaves": 10879.3594,
     "parents": 408.1875,
@@ -18,11 +18,22 @@
     "mixed_or_other": 35211.2661,
     "standalone_validation": null,
     "total": 87288.9848
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 74378.171875,
+     "ancestor_search": 3079.4375,
+     "offbook_search": 32422.625,
+     "assembly": 647.203125,
+     "reuse_plan": 1275.9375,
+     "mixed_search": 0
+    },
+    "total": 111803.375
    }
   },
   {
    "class": "I9",
-   "certificate_sha256": "ce4fa4b66ee855035216e459fcc44c9ce76686d994d8137e348ee9ccda84a26e",
+   "certificate_sha256": "fb01a8d8c43a1259bac43b0cff65dc3d23f9bbb2bdef05ec86dc10379ba3074d",
    "stage_cpu_s": {
     "leaves": 7233.1094,
     "parents": 2043.14,
@@ -30,6 +41,17 @@
     "mixed_or_other": 40524.141,
     "standalone_validation": 189.656,
     "total": 49990.046
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 14933.4375,
+     "ancestor_search": 6757.265625,
+     "offbook_search": 24224.171875,
+     "assembly": 723.890625,
+     "reuse_plan": 1275.859375,
+     "mixed_search": 0
+    },
+    "total": 47914.625
    }
   },
   {
@@ -42,11 +64,22 @@
     "mixed_or_other": 14288.3281,
     "standalone_validation": 0,
     "total": 19796.875
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
    "class": "I10",
-   "certificate_sha256": "80730eaf122bd1bf1b6276cf40b64713aebc167a32cba8fa9f6430dbda6992a0",
+   "certificate_sha256": "de89ded5714aa3d8b432b35d1e60e85b3d00e1db79322303ae950af5a4348734",
    "stage_cpu_s": {
     "leaves": 4849.5156,
     "parents": 450.672,
@@ -54,11 +87,22 @@
     "mixed_or_other": 23519.5929,
     "standalone_validation": 27.953,
     "total": 28847.734
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 206.359375,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 448.0625,
+     "reuse_plan": 415.15625,
+     "mixed_search": 1941.859375
+    },
+    "total": 3011.4375
    }
   },
   {
    "class": "J10",
-   "certificate_sha256": "b85cf8af14eb7f28a42e7b3ec041adc207e7e885109e8c3a465890c12900a574",
+   "certificate_sha256": "05b6f7aca6e8119be27b0ea52676dea98ae1fb7747ea6f02ce3690349d7ac8fc",
    "stage_cpu_s": {
     "leaves": 5701.3281,
     "parents": 338.11,
@@ -66,11 +110,22 @@
     "mixed_or_other": 18394.4996,
     "standalone_validation": 20.703,
     "total": 24454.641
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 1116.1875,
+     "assembly": 290.578125,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 1406.765625
    }
   },
   {
    "class": "H11",
-   "certificate_sha256": "c5bdb4df6f7a3b6c01a5419a33d84d4c43ad5efcabab78015fc663dff000617a",
+   "certificate_sha256": "ddadf683a1a8ef465b24759181f224a9549af3a704d8357e279985179e9ba148",
    "stage_cpu_s": {
     "leaves": 4139.375,
     "parents": 352.734,
@@ -78,11 +133,22 @@
     "mixed_or_other": 16168.5469,
     "standalone_validation": 17.766,
     "total": 20678.422
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 1471.625,
+     "assembly": 437.984375,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 1909.609375
    }
   },
   {
    "class": "I11",
-   "certificate_sha256": "4dbbc79cf6380afca252dc4d9a285a2a69fc7e8807ccf1f2e5a1187396053c74",
+   "certificate_sha256": "7858646412f029e03ae40ec1cf799c47154659fa85907916ddd018f8b3064e21",
    "stage_cpu_s": {
     "leaves": 5066.5156,
     "parents": 333.266,
@@ -90,11 +156,22 @@
     "mixed_or_other": 17853.1874,
     "standalone_validation": 11.078,
     "total": 23264.047
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 772.4375,
+     "assembly": 418.78125,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 1191.21875
    }
   },
   {
    "class": "J11",
-   "certificate_sha256": "21fff782d6bbe9870a31d21e724bf52ef6651fd017a2ec6952f6f51fd95080a5",
+   "certificate_sha256": "d05a9c359faf8d2c249198ebd727d5b6369feffc7b271112cacb071403f414d7",
    "stage_cpu_s": {
     "leaves": 5744.5156,
     "parents": 339.078,
@@ -102,11 +179,22 @@
     "mixed_or_other": 18597.6721,
     "standalone_validation": 13.703,
     "total": 24694.969
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 1125.921875,
+     "assembly": 414.734375,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 1540.65625
    }
   },
   {
    "class": "K11",
-   "certificate_sha256": "d305d79cc7da976ba38f200112fe9ee858993d0f0b53e0aea997f044892ffea5",
+   "certificate_sha256": "ab38d5c5f644d810e72b9f7a3d543c0501b798f41dbf58a8acb92a9f8c3666e6",
    "stage_cpu_s": {
     "leaves": 3683.7969,
     "parents": 239.547,
@@ -114,11 +202,22 @@
     "mixed_or_other": 14617.4065,
     "standalone_validation": 28.266,
     "total": 18569.016
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 1369.0625,
+     "assembly": 341.375,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 1710.4375
    }
   },
   {
    "class": "H12",
-   "certificate_sha256": "0dccea9b5d7bde7456e64e5e60e9121dc895a5116d914567dcc9bc729d4c526f",
+   "certificate_sha256": "be4090ded4baa9b90ed6945335ae9b48b0eaae49e759a78dd87a57a1e73c529e",
    "stage_cpu_s": {
     "leaves": 3809.9062,
     "parents": 215.344,
@@ -126,11 +225,22 @@
     "mixed_or_other": 13557.9998,
     "standalone_validation": 16.109,
     "total": 17599.359
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 1857.578125,
+     "assembly": 304.734375,
+     "reuse_plan": 0.328125,
+     "mixed_search": 0
+    },
+    "total": 2162.640625
    }
   },
   {
    "class": "I12",
-   "certificate_sha256": "37544930c36f8395e299793da0b60f4f8195e5f7b2ad764088e6fdd0fe9db397",
+   "certificate_sha256": "07feda53ff47fbb1bfc9c5f7d7ff662da80930cf4cadefc71aae9588168497bf",
    "stage_cpu_s": {
     "leaves": 3702.25,
     "parents": 243.562,
@@ -138,11 +248,22 @@
     "mixed_or_other": 14117.3278,
     "standalone_validation": 13.078,
     "total": 18076.218
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 845.578125,
+     "assembly": 306.4375,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 1152.015625
    }
   },
   {
    "class": "J12",
-   "certificate_sha256": "011d781801307b64a4eb2ff2ae703a5d83f68818f156885cffe810de8600ed7c",
+   "certificate_sha256": "c0930d0cfa2cdf4aab7e1bd28fd97b1f43b929c0251cbacd70c7a394d2e29944",
    "stage_cpu_s": {
     "leaves": 3620.5156,
     "parents": 209.609,
@@ -150,11 +271,22 @@
     "mixed_or_other": 13309.0,
     "standalone_validation": 14.453,
     "total": 17153.578
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 1326.296875,
+     "assembly": 277.125,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 1603.421875
    }
   },
   {
    "class": "K12",
-   "certificate_sha256": "4024c4b646457ed77b50a8d0ee3fae3f1fae5158bef5c3c7f16b395bc5cb493c",
+   "certificate_sha256": "834f09e963d48cf9399a1f846da4835cb215113c4cc1bddf5caff0cdf99ceb32",
    "stage_cpu_s": {
     "leaves": 4161.5938,
     "parents": 223.891,
@@ -162,11 +294,22 @@
     "mixed_or_other": 14106.2496,
     "standalone_validation": 15.797,
     "total": 18507.531
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 2313.75,
+     "assembly": 310.328125,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 2624.078125
    }
   },
   {
    "class": "H13",
-   "certificate_sha256": "d3db8029c07cec565d1fd7d23f7c4f4dde0f0ecf54dbcfce715712803224ddd5",
+   "certificate_sha256": "ffe6d8c6247f8ad5c48b87b5ff45c4caf572719978b9d3b18da0b624a3ec9ada",
    "stage_cpu_s": {
     "leaves": 3656.6719,
     "parents": 218.969,
@@ -174,11 +317,22 @@
     "mixed_or_other": 12605.343,
     "standalone_validation": 23.703,
     "total": 16504.687
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 980.875,
+     "assembly": 320.828125,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 1301.703125
    }
   },
   {
    "class": "I13",
-   "certificate_sha256": "dc5807fdf0412ab0d489829d1fba91be445641912c51329008f7c00e69874422",
+   "certificate_sha256": "6425bfc67cd7cce89103757d8132fddc1f6e1033d670ff85e8bae89841c96183",
    "stage_cpu_s": {
     "leaves": 3603.1719,
     "parents": 198.906,
@@ -186,11 +340,22 @@
     "mixed_or_other": 13019.7352,
     "standalone_validation": 37.203,
     "total": 16859.016
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 1455.21875,
+     "assembly": 286.46875,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 1741.6875
    }
   },
   {
    "class": "J13",
-   "certificate_sha256": "29a2f02565c10dcac9ed630171770c646d66f3f23939f34379d5e4f8e088e679",
+   "certificate_sha256": "feda6e6de8da7b7a655e21ac5db23711206efbb45d3a64c09eaacfb2a79d9520",
    "stage_cpu_s": {
     "leaves": 3574.6406,
     "parents": 188.812,
@@ -198,11 +363,22 @@
     "mixed_or_other": 11703.4535,
     "standalone_validation": 38.312,
     "total": 15505.218
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 3164.75,
+     "assembly": 295.734375,
+     "reuse_plan": 0.65625,
+     "mixed_search": 0
+    },
+    "total": 3461.140625
    }
   },
   {
    "class": "L12",
-   "certificate_sha256": "85b06f96328404d65adc2c3552fc430a5f6b87f2c5212ab7e4c0f0250e3644e3",
+   "certificate_sha256": "22120f3a1a4c4ea3404c9a46f5cc3a32d5ba4467244c85d0796e64d7088114cb",
    "stage_cpu_s": {
     "leaves": 3506.3594,
     "parents": 180.375,
@@ -210,11 +386,22 @@
     "mixed_or_other": 12486.9069,
     "standalone_validation": 23.828,
     "total": 16197.469
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 2316.0,
+     "assembly": 256.046875,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 2572.046875
    }
   },
   {
    "class": "K13",
-   "certificate_sha256": "ed5b6df57caa507e713babbff7234d200b455c6602e08b011092bc16eda0fe90",
+   "certificate_sha256": "11f8d98d80968c2634c39576cb7ee5b10dc67c985481f54a9c2490250cfbb234",
    "stage_cpu_s": {
     "leaves": 0,
     "parents": 196.125,
@@ -222,6 +409,17 @@
     "mixed_or_other": 16770.3127,
     "standalone_validation": 44.078,
     "total": 17016.063
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 2894.0625,
+     "assembly": 243.46875,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 3137.53125
    }
   },
   {
@@ -234,6 +432,17 @@
     "mixed_or_other": 10126.2503,
     "standalone_validation": 0,
     "total": 13473.109
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -246,6 +455,17 @@
     "mixed_or_other": 12398.8905,
     "standalone_validation": 0,
     "total": 15956.688
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -258,6 +478,17 @@
     "mixed_or_other": 12413.3441,
     "standalone_validation": 0,
     "total": 15961.61
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -270,6 +501,17 @@
     "mixed_or_other": 12444.5159,
     "standalone_validation": 0,
     "total": 17502.563
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -282,6 +524,17 @@
     "mixed_or_other": 12521.3437,
     "standalone_validation": 0,
     "total": 16921.265
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -294,6 +547,17 @@
     "mixed_or_other": 8554.25,
     "standalone_validation": 0,
     "total": 12615.937
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -306,6 +570,17 @@
     "mixed_or_other": 8783.5471,
     "standalone_validation": 0,
     "total": 12752.063
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -318,6 +593,17 @@
     "mixed_or_other": 10203.1094,
     "standalone_validation": 0,
     "total": 14225.969
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -330,6 +616,17 @@
     "mixed_or_other": 11595.672,
     "standalone_validation": 0,
     "total": 15938.593
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -342,6 +639,17 @@
     "mixed_or_other": 10949.641,
     "standalone_validation": 0,
     "total": 15115.813
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -354,6 +662,17 @@
     "mixed_or_other": 9553.8122,
     "standalone_validation": 0,
     "total": 14198.671
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -366,6 +685,17 @@
     "mixed_or_other": 13403.3282,
     "standalone_validation": 0,
     "total": 18493.735
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -378,6 +708,17 @@
     "mixed_or_other": 12395.4061,
     "standalone_validation": 0,
     "total": 18264.359
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -390,6 +731,17 @@
     "mixed_or_other": 10916.3441,
     "standalone_validation": 0,
     "total": 15115.844
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -402,6 +754,17 @@
     "mixed_or_other": 9067.734,
     "standalone_validation": 0,
     "total": 17585.328
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -414,6 +777,17 @@
     "mixed_or_other": 10285.672,
     "standalone_validation": 0,
     "total": 18978.469
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   },
   {
@@ -426,9 +800,21 @@
     "mixed_or_other": 1696.5312,
     "standalone_validation": null,
     "total": 14921.5
+   },
+   "lowering_to_31_cpu_s": {
+    "by_kind": {
+     "leaf_search": 0,
+     "ancestor_search": 0,
+     "offbook_search": 0,
+     "assembly": 0,
+     "reuse_plan": 0,
+     "mixed_search": 0
+    },
+    "total": 0
    }
   }
  ],
  "shared_by_H9_and_M13_cpu_s": 600.2656,
- "total_cpu_s": 719625.6554
+ "total_cpu_s": 719625.6554,
+ "lowering_to_31_total_cpu_s": 190244.390625
 }

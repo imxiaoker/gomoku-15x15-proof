@@ -1,8 +1,8 @@
 {
- "sha256": "dddbbb223fd884f803a05a79b10014fab9f1a04138f743f77731ff1617a1f9c9",
- "bytes": 155421676,
- "nodes": 6162138,
- "root_bound": 35,
+ "sha256": "69d4bb6a542f51789fbb139bf46636bbea988e53918635c5da15fcbd02836c0a",
+ "bytes": 157296171,
+ "nodes": 6243057,
+ "root_bound": 33,
  "vcf_cap": 10,
  "classes": [
   {
@@ -246,9 +246,9 @@
   },
   {
    "class": "H13",
-   "input_sha256": "d3db8029c07cec565d1fd7d23f7c4f4dde0f0ecf54dbcfce715712803224ddd5",
-   "root_bound": 33,
-   "nodes": 172697,
+   "input_sha256": "ffe6d8c6247f8ad5c48b87b5ff45c4caf572719978b9d3b18da0b624a3ec9ada",
+   "root_bound": 31,
+   "nodes": 171577,
    "offset": 2142530,
    "white_replies": [
     "C8",
@@ -259,10 +259,10 @@
   },
   {
    "class": "I13",
-   "input_sha256": "dc5807fdf0412ab0d489829d1fba91be445641912c51329008f7c00e69874422",
-   "root_bound": 33,
-   "nodes": 159554,
-   "offset": 2315227,
+   "input_sha256": "6425bfc67cd7cce89103757d8132fddc1f6e1033d670ff85e8bae89841c96183",
+   "root_bound": 31,
+   "nodes": 158661,
+   "offset": 2314107,
    "white_replies": [
     "C7",
     "C9",
@@ -276,10 +276,10 @@
   },
   {
    "class": "J13",
-   "input_sha256": "29a2f02565c10dcac9ed630171770c646d66f3f23939f34379d5e4f8e088e679",
-   "root_bound": 33,
-   "nodes": 167824,
-   "offset": 2474781,
+   "input_sha256": "feda6e6de8da7b7a655e21ac5db23711206efbb45d3a64c09eaacfb2a79d9520",
+   "root_bound": 31,
+   "nodes": 166595,
+   "offset": 2472768,
    "white_replies": [
     "C10",
     "C6",
@@ -293,10 +293,10 @@
   },
   {
    "class": "K13",
-   "input_sha256": "ed5b6df57caa507e713babbff7234d200b455c6602e08b011092bc16eda0fe90",
-   "root_bound": 33,
-   "nodes": 168953,
-   "offset": 2642605,
+   "input_sha256": "11f8d98d80968c2634c39576cb7ee5b10dc67c985481f54a9c2490250cfbb234",
+   "root_bound": 31,
+   "nodes": 162458,
+   "offset": 2639363,
    "white_replies": [
     "C11",
     "C5",
@@ -313,7 +313,7 @@
    "input_sha256": "2927ba8f21068e2ae7b61fe3d94611329906846c20f2c41a2ead62ca0beb27df",
    "root_bound": 31,
    "nodes": 147020,
-   "offset": 2811558,
+   "offset": 2801821,
    "white_replies": [
     "C12",
     "C4",
@@ -330,7 +330,7 @@
    "input_sha256": "c4987ec3776a19981594ae3ce9e2a0a28797a1237389dce09197e2c1e75b8985",
    "root_bound": 23,
    "nodes": 149693,
-   "offset": 2958578,
+   "offset": 2948841,
    "white_replies": [
     "C13",
     "C3",
@@ -340,10 +340,10 @@
   },
   {
    "class": "H12",
-   "input_sha256": "0dccea9b5d7bde7456e64e5e60e9121dc895a5116d914567dcc9bc729d4c526f",
-   "root_bound": 33,
-   "nodes": 157272,
-   "offset": 3108271,
+   "input_sha256": "be4090ded4baa9b90ed6945335ae9b48b0eaae49e759a78dd87a57a1e73c529e",
+   "root_bound": 31,
+   "nodes": 154127,
+   "offset": 3098534,
    "white_replies": [
     "D8",
     "H12",
@@ -353,10 +353,10 @@
   },
   {
    "class": "I12",
-   "input_sha256": "37544930c36f8395e299793da0b60f4f8195e5f7b2ad764088e6fdd0fe9db397",
-   "root_bound": 33,
-   "nodes": 169551,
-   "offset": 3265543,
+   "input_sha256": "07feda53ff47fbb1bfc9c5f7d7ff662da80930cf4cadefc71aae9588168497bf",
+   "root_bound": 31,
+   "nodes": 168074,
+   "offset": 3252661,
    "white_replies": [
     "D7",
     "D9",
@@ -370,10 +370,10 @@
   },
   {
    "class": "J12",
-   "input_sha256": "011d781801307b64a4eb2ff2ae703a5d83f68818f156885cffe810de8600ed7c",
-   "root_bound": 33,
-   "nodes": 162078,
-   "offset": 3435094,
+   "input_sha256": "c0930d0cfa2cdf4aab7e1bd28fd97b1f43b929c0251cbacd70c7a394d2e29944",
+   "root_bound": 31,
+   "nodes": 158732,
+   "offset": 3420735,
    "white_replies": [
     "D10",
     "D6",
@@ -387,10 +387,10 @@
   },
   {
    "class": "K12",
-   "input_sha256": "4024c4b646457ed77b50a8d0ee3fae3f1fae5158bef5c3c7f16b395bc5cb493c",
-   "root_bound": 33,
-   "nodes": 184897,
-   "offset": 3597172,
+   "input_sha256": "834f09e963d48cf9399a1f846da4835cb215113c4cc1bddf5caff0cdf99ceb32",
+   "root_bound": 31,
+   "nodes": 183647,
+   "offset": 3579467,
    "white_replies": [
     "D11",
     "D5",
@@ -404,10 +404,10 @@
   },
   {
    "class": "L12",
-   "input_sha256": "85b06f96328404d65adc2c3552fc430a5f6b87f2c5212ab7e4c0f0250e3644e3",
-   "root_bound": 33,
-   "nodes": 157742,
-   "offset": 3782069,
+   "input_sha256": "22120f3a1a4c4ea3404c9a46f5cc3a32d5ba4467244c85d0796e64d7088114cb",
+   "root_bound": 31,
+   "nodes": 151345,
+   "offset": 3763114,
    "white_replies": [
     "D12",
     "D4",
@@ -417,10 +417,10 @@
   },
   {
    "class": "H11",
-   "input_sha256": "c5bdb4df6f7a3b6c01a5419a33d84d4c43ad5efcabab78015fc663dff000617a",
-   "root_bound": 33,
-   "nodes": 171010,
-   "offset": 3939811,
+   "input_sha256": "ddadf683a1a8ef465b24759181f224a9549af3a704d8357e279985179e9ba148",
+   "root_bound": 31,
+   "nodes": 169089,
+   "offset": 3914459,
    "white_replies": [
     "E8",
     "H11",
@@ -430,10 +430,10 @@
   },
   {
    "class": "I11",
-   "input_sha256": "4dbbc79cf6380afca252dc4d9a285a2a69fc7e8807ccf1f2e5a1187396053c74",
-   "root_bound": 33,
-   "nodes": 188657,
-   "offset": 4110821,
+   "input_sha256": "7858646412f029e03ae40ec1cf799c47154659fa85907916ddd018f8b3064e21",
+   "root_bound": 31,
+   "nodes": 187407,
+   "offset": 4083548,
    "white_replies": [
     "E7",
     "E9",
@@ -447,10 +447,10 @@
   },
   {
    "class": "J11",
-   "input_sha256": "21fff782d6bbe9870a31d21e724bf52ef6651fd017a2ec6952f6f51fd95080a5",
-   "root_bound": 33,
-   "nodes": 323910,
-   "offset": 4299478,
+   "input_sha256": "d05a9c359faf8d2c249198ebd727d5b6369feffc7b271112cacb071403f414d7",
+   "root_bound": 31,
+   "nodes": 321835,
+   "offset": 4270955,
    "white_replies": [
     "E10",
     "E6",
@@ -464,10 +464,10 @@
   },
   {
    "class": "K11",
-   "input_sha256": "d305d79cc7da976ba38f200112fe9ee858993d0f0b53e0aea997f044892ffea5",
-   "root_bound": 33,
-   "nodes": 152352,
-   "offset": 4623388,
+   "input_sha256": "ab38d5c5f644d810e72b9f7a3d543c0501b798f41dbf58a8acb92a9f8c3666e6",
+   "root_bound": 31,
+   "nodes": 150381,
+   "offset": 4592790,
    "white_replies": [
     "E11",
     "E5",
@@ -480,7 +480,7 @@
    "input_sha256": "9d3b77173657b44a3a256dd21327c48cce646865de8cb19efa001bdbc2b6f96c",
    "root_bound": 29,
    "nodes": 221240,
-   "offset": 4775740,
+   "offset": 4743171,
    "white_replies": [
     "F8",
     "H10",
@@ -490,10 +490,10 @@
   },
   {
    "class": "I10",
-   "input_sha256": "80730eaf122bd1bf1b6276cf40b64713aebc167a32cba8fa9f6430dbda6992a0",
-   "root_bound": 33,
-   "nodes": 263310,
-   "offset": 4996980,
+   "input_sha256": "de89ded5714aa3d8b432b35d1e60e85b3d00e1db79322303ae950af5a4348734",
+   "root_bound": 31,
+   "nodes": 262930,
+   "offset": 4964411,
    "white_replies": [
     "F7",
     "F9",
@@ -507,10 +507,10 @@
   },
   {
    "class": "J10",
-   "input_sha256": "b85cf8af14eb7f28a42e7b3ec041adc207e7e885109e8c3a465890c12900a574",
-   "root_bound": 33,
-   "nodes": 256231,
-   "offset": 5260290,
+   "input_sha256": "05b6f7aca6e8119be27b0ea52676dea98ae1fb7747ea6f02ce3690349d7ac8fc",
+   "root_bound": 31,
+   "nodes": 255380,
+   "offset": 5227341,
    "white_replies": [
     "F10",
     "F6",
@@ -520,10 +520,10 @@
   },
   {
    "class": "H9",
-   "input_sha256": "90caf5ab5b3dcda31513e31e74d39b3028d94432d9e353cbf17255dc4d7d48ec",
-   "root_bound": 33,
-   "nodes": 428067,
-   "offset": 5516521,
+   "input_sha256": "cef6361d6c146cab38f983f2ed25aa2c7960299c1eeb248c46d9a7edfd4d1969",
+   "root_bound": 31,
+   "nodes": 460350,
+   "offset": 5482721,
    "white_replies": [
     "G8",
     "H7",
@@ -533,10 +533,10 @@
   },
   {
    "class": "I9",
-   "input_sha256": "ce4fa4b66ee855035216e459fcc44c9ce76686d994d8137e348ee9ccda84a26e",
-   "root_bound": 33,
-   "nodes": 217550,
-   "offset": 5944588,
+   "input_sha256": "fb01a8d8c43a1259bac43b0cff65dc3d23f9bbb2bdef05ec86dc10379ba3074d",
+   "root_bound": 31,
+   "nodes": 299986,
+   "offset": 5943071,
    "white_replies": [
     "G7",
     "G9",
@@ -547,17 +547,19 @@
  ],
  "assembly": "python3 tools/whole_board.py empty-board.gkpc certificates/classes/*.gkpc",
  "checks": {
-  "Rust": {
-   "result": "ACCEPT root_bound=35",
-   "wall_seconds": 1097,
-   "memory": "about 5 GB",
-   "platform": "Linux x86-64"
-  },
   "C": {
-   "result": "ACCEPT root_bound=35",
-   "wall_seconds": 5718.906,
-   "cpu_seconds": 3918.046875,
-   "platform": "Windows, one performance core of an Intel(R) Core(TM) Ultra 9 285H"
+   "result": "ACCEPT root_bound=33",
+   "wall_seconds": 3386.7510995,
+   "cpu_seconds": 3203.84375,
+   "peak_memory_bytes": 1119399936,
+   "platform": "Windows 10, build 10.0.19045, AMD64, Intel(R) Core(TM) Ultra 9 285H, native single process. Peak memory = kernel lifetime peak working set (bytes). Logical CPU 12 (P core)."
+  },
+  "Rust": {
+   "result": "ACCEPT root_bound=33",
+   "wall_seconds": 557.9982484,
+   "cpu_seconds": 526.65625,
+   "peak_memory_bytes": 5124624384,
+   "platform": "Windows 10, build 10.0.19045, AMD64, Intel(R) Core(TM) Ultra 9 285H, native single process. Peak memory = kernel lifetime peak working set (bytes). Logical CPU 10 (P core)."
   },
   "outputs_byte_identical": true
  }
