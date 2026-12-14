@@ -1,0 +1,33 @@
+W7 supports and clauses by size (translation only) {
+  '3': [ 12, 16 ],
+  '4': [ 28, 32 ],
+  '5': [ 8, 8 ],
+  '6': [ 1540, 2404 ]
+}
+Rooted unions for W6 [
+      0,   0,   10,
+     30, 139, 1710,
+  10046
+]
+W6 supports and clauses by size (translation only) {
+  '3': [ 12, 16 ],
+  '4': [ 514, 896 ],
+  '5': [ 3032, 4616 ],
+  '6': [ 25108, 54628 ]
+}
+Rooted unions for W5 [ 0, 0, 10, 282, 3838, 67838 ]
+W5 supports and clauses by size (translation only) { '3': [ 12, 16 ], '4': [ 3411, 27584 ], '5': [ 103726, 788136 ] }
+W5 seeds of size 4 and 5 477 13145
+W5 tested, retained, retained up to translation 16450 5404 42295
+W5 four-point records, up to D4 63
+W4 parents and retained (D4 / translation) 2958 22514 743 5472 short cases 39 short bad 3
+W3 parents and retained (D4 / translation) 234 1678 34 214 short cases 4 short bad 0
+W2 parents and retained (D4 / translation) 12 34 2 4 short cases 0 short bad 0
+W1 pass fails in the reduction against 8 B2 replies
+DEF [[1,-1],[[[-1,-1],[-2,-2]],[[1,1],[2,2]],[[-1,1],[0,1]],[[-1,0],[-2,0]],[[1,0],[2,0]],[[0,-1],[0,-2]],[[0,1],[0,2]]]]
+DEF [[1,0],[[[1,-1],[0,-1]],[[-1,-1],[-2,-2]],[[1,1],[0,1]],[[-1,1],[-2,2]],[[-1,0],[-2,0]],[[0,-1],[0,-2]],[[0,1],[0,2]]]]
+DEF [[2,1],[[[1,-1],[2,-2]],[[-1,-1],[0,-1]],[[1,1],[-1,-1]],[[-1,1],[-1,0]],[[-1,0],[-2,0]],[[1,0],[1,-1]],[[0,-1],[-1,-1]],[[0,1],[0,2]]]]
+DEF [[2,2],[[[1,-1],[0,-1]],[[-1,-1],[0,-1]],[[1,1],[0,1]],[[-1,1],[0,1]],[[-1,0],[-2,0]],[[1,0],[0,-1]],[[0,-1],[0,-2]],[[0,1],[-1,0]]]]
+W1 adequate defenses verified by symmetry: 20
+W1 parents and retained (D4 / translation) 1 1 0 0 short cases 0 short bad 0
+PASS: no obstruction for a single black stone

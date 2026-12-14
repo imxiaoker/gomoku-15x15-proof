@@ -1,5 +1,5 @@
 {
- "note": "Runs of the three programs for the lower bound N >= 19 (paper, Section 8.2) on one machine. The JavaScript programs were run on files identical to those in lower-bound/lb19/. Peak memory is the peak working set of the process. All three programs print the failing-set counts below; lb19_check.js and lb19_verify.rs also print the requirement counts, while lb19_crosscheck.js builds smaller families with the same failing sets.",
+ "note": "Runs of the three programs for the lower bound N >= 19 (paper, Section 6.5) on one machine. The JavaScript programs were run on files identical to those in lower-bound/lb19/. Peak memory is the peak working set of the process. All three programs print the failing-set counts below; lb19_check.js and lb19_verify.rs also print the requirement counts, while lb19_crosscheck.js builds smaller families with the same numbers of failing sets.",
  "platform": {
   "cpu": "Intel Core Ultra 9 285H",
   "ram_bytes": 68719476736,

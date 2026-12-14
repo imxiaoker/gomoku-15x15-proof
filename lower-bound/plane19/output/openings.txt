@@ -1,0 +1,3 @@
+Black openings with arbitrary first White choice in this construction: 104
+Guaranteed ordered opening pairs: 25716 out of 50400
+D4 orbits of the guaranteed pairs: 3259

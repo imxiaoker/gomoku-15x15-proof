@@ -1,0 +1,51 @@
+{
+  "source": "2ecbcf85b204cc6a8ffe0b98d1f45e0ec77da533",
+  "toolchain": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "commands": [
+    {
+      "command": "python tools/check_spec.py",
+      "reference": "measure/stage5/clean/scan-finish.txt",
+      "sha256_lf": "c03bc3a3e536679309953ad1473849983ffa555487b70258ae6186d277dfa39e",
+      "returncode": 0,
+      "wall_s": 0.070195,
+      "cpu_s": 0.0625,
+      "peak_ws_bytes": 14782464
+    },
+    {
+      "command": "lake env lean tools/Audit.lean",
+      "reference": "measure/stage5/clean/math.txt",
+      "sha256_lf": "a23924d3116cd533330a4567ddb5a8a450abe0562157c9be8e562754f82506bf",
+      "returncode": 0,
+      "wall_s": 1.543005,
+      "cpu_s": 1.59375,
+      "peak_ws_bytes": 468164608
+    },
+    {
+      "command": "lake env lean tools/NativeAudit.lean",
+      "reference": "measure/stage5/clean/pilot.txt",
+      "sha256_lf": "a98738d30267281abd97fe4ac4888ebdb50cc703f0b078bb8065d0ad344233db",
+      "returncode": 0,
+      "wall_s": 1.424603,
+      "cpu_s": 1.46875,
+      "peak_ws_bytes": 468144128
+    },
+    {
+      "command": "lake env python tools/audit_local.py --with-upper",
+      "reference": "measure/stage5/clean/local.txt",
+      "sha256_lf": "cd0b7e379c75b6dd0606a98ff115b00b26e8847d990c4425bcad883f2a54b65a",
+      "returncode": 0,
+      "wall_s": 9.758593,
+      "cpu_s": 9.6875,
+      "peak_ws_bytes": 468725760
+    },
+    {
+      "command": "lake env lean tools/AuditUpper.lean",
+      "reference": "measure/stage5/clean/upper-audit.txt",
+      "sha256_lf": "8e8bb1fdd58557967d363c4fd22e2a553744165fa6ead472104d2eb1485614e2",
+      "returncode": 0,
+      "wall_s": 1.587858,
+      "cpu_s": 1.53125,
+      "peak_ws_bytes": 468164608
+    }
+  ]
+}

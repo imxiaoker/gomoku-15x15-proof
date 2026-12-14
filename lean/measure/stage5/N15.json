@@ -1,0 +1,27 @@
+{
+  "class": "N15",
+  "cell": [
+    0,
+    13
+  ],
+  "wall_s": 672.959604,
+  "cpu_s": 660.609375,
+  "peak_ws_bytes": 662532096,
+  "total_processes": 7,
+  "measured_processes": 7,
+  "embed_ms": 16,
+  "checked_ms": 670545,
+  "lake_times": {
+    "lean": "671s",
+    "object": "124ms",
+    "link": "279ms"
+  },
+  "plugins": [
+    "gomoku_x2dlean_Gomoku.dll",
+    "gomoku_x2dlean_Pilot.dll",
+    "gomoku_x2dlean_Bench.dll"
+  ],
+  "olean_bytes": 3507072,
+  "dll_bytes": 3556864,
+  "embedded_sha256": "d72f27146e693c21ffc208ed352fb08490aedead67e7086cac9dae8b43942b3f"
+}

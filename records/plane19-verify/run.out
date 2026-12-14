@@ -1,0 +1,225 @@
+plane19_verify: N_inf >= 19 on the infinite board; threads 4, pruning true
+R7 (after White's move 7): |A|  supports (D4 / translation)  requirements (D4 / translation)
+   3           4 /         12           4 /         16
+   4          10 /         28          10 /         32
+   5           2 /          8           2 /          8
+   6         202 /       1540         312 /       2404
+  all        218 /       1588         328 /       2460   fingerprint ecdf5938b9b646a6
+  check ok    R7: requirements up to translation: 2460 (expected 2460)
+  check ok    R7: supports up to translation: 1588 (expected 1588)
+  check ok    R7: smallest |A|: 3 (expected 3)
+  information: fingerprint ecdf5938b9b646a6; the 15x15 family of lb21_verify has ecdf5938b9b646a6: identical
+[R6] backward step to m = 6
+    rooted supports 9428  (0.0s)
+    unions by size [0, 0, 10, 30, 139, 1710, 10046]
+    unions 11935  (0.0s)
+    group a: 1889 unions with fewer than m points, 1 chunks
+    group a: 1889 / 1889 unions processed, chunk 1 / 1  (0.1s, about 0s to go in this group)
+    seed family: 681 supports  (0.1s)
+    group b: 10046 unions with m points, 1 chunks, pruned by the seed family
+    group b: 10046 / 10046 unions processed, chunk 1 / 1  (0.1s, about 0s to go in this group)
+    raw requirements 8332 new, 8652 with inherited  (0.1s)
+    reduced  (0.2s, peak memory n/a)
+R6 (after White's move 6): |A|  supports (D4 / translation)  requirements (D4 / translation)
+   3           4 /         12           4 /         16
+   4          81 /        514         124 /        896
+   5         394 /       3032         578 /       4616
+   6        3178 /      25108        6864 /      54628
+  all       3657 /      28666        7570 /      60156   fingerprint 22d3c1c85c4052da
+  check ok    R6: requirements up to translation: 60156 (expected 60156)
+  check ok    R6: supports up to translation: 28666 (expected 28666)
+  check ok    R6: smallest |A|: 3 (expected 3)
+  information: fingerprint 22d3c1c85c4052da; the 15x15 family of lb21_verify has 22d3c1c85c4052da: identical
+[R5] backward step to m = 5
+    rooted supports 167900  (0.1s)
+    unions by size [0, 0, 10, 282, 3838, 67838]
+    unions 71968  (0.2s)
+    group a: 4130 unions with fewer than m points, 1 chunks
+    group a: 4130 / 4130 unions processed, chunk 1 / 1  (0.2s, about 0s to go in this group)
+    seed family: 918 supports  (0.2s)
+    group b: 67838 unions with m points, 3 chunks, pruned by the seed family
+    group b: 25000 / 67838 unions processed, chunk 1 / 3  (0.3s, about 0s to go in this group)
+    group b: 50000 / 67838 unions processed, chunk 2 / 3  (0.5s, about 0s to go in this group)
+    group b: 67838 / 67838 unions processed, chunk 3 / 3  (0.6s, about 0s to go in this group)
+    raw requirements 101979 new, 102613 with inherited  (0.6s)
+    reduced  (1.7s, peak memory n/a)
+R5 (after White's move 5): |A|  supports (D4 / translation)  requirements (D4 / translation)
+   3           4 /         12           4 /         16
+   4         475 /       3411        3470 /      27584
+   5       13101 /     103726       98589 /     788136
+  all      13580 /     107149      102063 /     815736   fingerprint f908a37d5174b76e
+  check ok    R5: requirements up to translation: 815736 (expected 815736)
+  check ok    R5: supports up to translation: 107149 (expected 107149)
+  check ok    R5: smallest |A|: 3 (expected 3)
+  information: fingerprint f908a37d5174b76e; the 15x15 family of lb21_verify has f908a37d5174b76e: identical
+families done (2.0s, peak memory n/a)
+[level 5] records before White's move 5 (Black has at most 5 stones)
+  level-5 tests: 815736 up to translation, on 107149 supports up to translation (13580 up to symmetry), support sizes 3..5
+  information agrees   level 5: smallest support size s: 3 (the description reports 3)
+  hypothesis of the localization lemma: 2s = 6 > j = 5
+  unions of supports with at most 5 points: 16454 up to symmetry, by size [0, 0, 0, 4, 477, 15973]  (0.1s)
+  sets T = U u E to evaluate: 16454 up to symmetry, 129774 up to translation (largest D(U) \ U of a union with room: 53 points)  (0.1s)
+  information: the description reports 129774 sets tested by its own program at this level
+    1645 / 16454 sets evaluated, 644 records  (0.1s)
+    3290 / 16454 sets evaluated, 1314 records  (0.2s)
+    4935 / 16454 sets evaluated, 2095 records  (0.2s)
+    6580 / 16454 sets evaluated, 2677 records  (0.3s)
+    8225 / 16454 sets evaluated, 3357 records  (0.3s)
+    9870 / 16454 sets evaluated, 3898 records  (0.3s)
+    11515 / 16454 sets evaluated, 4155 records  (0.3s)
+    13160 / 16454 sets evaluated, 4478 records  (0.4s)
+    14805 / 16454 sets evaluated, 4988 records  (0.4s)
+    16450 / 16454 sets evaluated, 5402 records  (0.4s)
+    16454 / 16454 sets evaluated, 5404 records  (0.4s)
+    evaluations: F_2 0, F_3 0, F_4 0, F_5 16454;  memo entries: level 2 0, level 3 0, level 4 0, level 5 0
+  records of level 5: stones  up to symmetry / up to translation
+     4        63 /      344
+     5      5341 /    41951
+    all     5404 /    42295   (largest D_T: 68 points, most tests in one record: 718, tests stored: 260426)
+  information agrees   level 5: records up to translation: 42295 (the description reports 42295)
+  information agrees   level 5: records of 1 stones: 0 (the description reports 0)
+  information agrees   level 5: records of 2 stones: 0 (the description reports 0)
+  information agrees   level 5: records of 3 stones: 0 (the description reports 0)
+  information agrees   level 5: records of 4 stones: 344 (the description reports 344)
+  information agrees   level 5: records of 5 stones: 41951 (the description reports 41951)
+  every record has at least 2 stones, so every level-4 test has a nonempty support
+  level 5 done (0.4s, peak memory n/a)
+  information (not a check): 42295 level-5 records (4 stones 344, 5 stones 41951) have, for some union U of supports inside T, every stone of T \ U in an inclusion-minimal set h \ U; the other 0 (4 stones 0, 5 stones 0) do not
+[level 4] records before White's move 4 (Black has at most 4 stones)
+  level-4 tests: 211131 up to translation, on 22462 supports up to translation (2948 up to symmetry), support sizes 3..4
+  information agrees   level 4: smallest support size s: 3 (the description reports 3)
+  hypothesis of the localization lemma: 2s = 6 > j = 4
+  unions of supports with at most 4 points: 2958 up to symmetry, by size [0, 0, 0, 39, 2919]  (0.0s)
+  sets T = U u E to evaluate: 2958 up to symmetry, 22514 up to translation (largest D(U) \ U of a union with room: 83 points)  (0.0s)
+  information: the description reports 22514 sets tested by its own program at this level
+    295 / 2958 sets evaluated, 110 records  (0.0s)
+    590 / 2958 sets evaluated, 235 records  (0.0s)
+    885 / 2958 sets evaluated, 308 records  (0.1s)
+    1180 / 2958 sets evaluated, 409 records  (0.1s)
+    1475 / 2958 sets evaluated, 467 records  (0.1s)
+    1770 / 2958 sets evaluated, 511 records  (0.1s)
+    2065 / 2958 sets evaluated, 549 records  (0.1s)
+    2360 / 2958 sets evaluated, 622 records  (0.1s)
+    2655 / 2958 sets evaluated, 692 records  (0.1s)
+    2950 / 2958 sets evaluated, 743 records  (0.1s)
+    2958 / 2958 sets evaluated, 743 records  (0.1s)
+    evaluations: F_2 0, F_3 0, F_4 2958, F_5 16545;  memo entries: level 2 0, level 3 0, level 4 0, level 5 16545
+  records of level 4: stones  up to symmetry / up to translation
+     3         3 /       12
+     4       740 /     5460
+    all      743 /     5472   (largest D_T: 137 points, most tests in one record: 164, tests stored: 31287)
+  information agrees   level 4: records up to translation: 5472 (the description reports 5472)
+  information agrees   level 4: records of 1 stones: 0 (the description reports 0)
+  information agrees   level 4: records of 2 stones: 0 (the description reports 0)
+  information agrees   level 4: records of 3 stones: 12 (the description reports 12)
+  information agrees   level 4: records of 4 stones: 5460 (the description reports 5460)
+  every record has at least 2 stones, so every level-3 test has a nonempty support
+  level 4 done (0.1s, peak memory n/a)
+[level 3] records before White's move 3 (Black has at most 3 stones)
+  level-3 tests: 21876 up to translation, on 1678 supports up to translation (234 up to symmetry), support sizes 2..3
+  information agrees   level 3: smallest support size s: 2 (the description reports 2)
+  hypothesis of the localization lemma: 2s = 4 > j = 3
+  unions of supports with at most 3 points: 234 up to symmetry, by size [0, 0, 4, 230]  (0.0s)
+  sets T = U u E to evaluate: 234 up to symmetry, 1678 up to translation (largest D(U) \ U of a union with room: 98 points)  (0.0s)
+  information: the description reports 1678 sets tested by its own program at this level
+    23 / 234 sets evaluated, 8 records  (0.0s)
+    46 / 234 sets evaluated, 11 records  (0.0s)
+    69 / 234 sets evaluated, 19 records  (0.1s)
+    92 / 234 sets evaluated, 21 records  (0.1s)
+    115 / 234 sets evaluated, 23 records  (0.1s)
+    138 / 234 sets evaluated, 23 records  (0.1s)
+    161 / 234 sets evaluated, 24 records  (0.1s)
+    184 / 234 sets evaluated, 29 records  (0.1s)
+    207 / 234 sets evaluated, 31 records  (0.1s)
+    230 / 234 sets evaluated, 34 records  (0.1s)
+    234 / 234 sets evaluated, 34 records  (0.1s)
+    evaluations: F_2 0, F_3 234, F_4 4047, F_5 125758;  memo entries: level 2 0, level 3 0, level 4 4047, level 5 142303
+  records of level 3: stones  up to symmetry / up to translation
+     3        34 /      214
+    all       34 /      214   (largest D_T: 166 points, most tests in one record: 147, tests stored: 1941)
+  information agrees   level 3: records up to translation: 214 (the description reports 214)
+  information agrees   level 3: records of 1 stones: 0 (the description reports 0)
+  information agrees   level 3: records of 2 stones: 0 (the description reports 0)
+  information agrees   level 3: records of 3 stones: 214 (the description reports 214)
+  every record has at least 2 stones, so every level-2 test has a nonempty support
+  level 3 done (0.1s, peak memory n/a)
+  check ok    level 3: records of 2 stones (there must be none: one would give a level-2 test with a 1-stone support, and 2s > 2 would fail): 0 (expected 0)
+[level 2] records before White's move 2 (Black has at most 2 stones)
+  level-2 tests: 642 up to translation, on 34 supports up to translation (12 up to symmetry), support sizes 2..2
+  information agrees   level 2: smallest support size s: 2 (the description reports 2)
+  hypothesis of the localization lemma: 2s = 4 > j = 2
+  unions of supports with at most 2 points: 12 up to symmetry, by size [0, 0, 12]  (0.0s)
+  sets T = U u E to evaluate: 12 up to symmetry, 34 up to translation (largest D(U) \ U of a union with room: 0 points)  (0.0s)
+  information: the description reports 34 sets tested by its own program at this level
+    1 / 12 sets evaluated, 1 records  (0.1s)
+    2 / 12 sets evaluated, 1 records  (0.2s)
+    3 / 12 sets evaluated, 1 records  (0.3s)
+    4 / 12 sets evaluated, 1 records  (0.4s)
+    5 / 12 sets evaluated, 1 records  (0.4s)
+    6 / 12 sets evaluated, 1 records  (0.8s)
+    7 / 12 sets evaluated, 1 records  (1.0s)
+    8 / 12 sets evaluated, 2 records  (1.2s)
+    9 / 12 sets evaluated, 2 records  (1.4s)
+    10 / 12 sets evaluated, 2 records  (1.6s)
+    11 / 12 sets evaluated, 2 records  (1.7s)
+    12 / 12 sets evaluated, 2 records  (2.0s)
+    evaluations: F_2 12, F_3 660, F_4 48837, F_5 1154110;  memo entries: level 2 0, level 3 660, level 4 52884, level 5 1296413
+  records of level 2: stones  up to symmetry / up to translation
+     2         2 /        4
+    all        2 /        4   (largest D_T: 226 points, most tests in one record: 52, tests stored: 88)
+  information agrees   level 2: records up to translation: 4 (the description reports 4)
+  information agrees   level 2: records of 1 stones: 0 (the description reports 0)
+  information agrees   level 2: records of 2 stones: 4 (the description reports 4)
+  level 2 done (2.0s, peak memory n/a)
+  level-2 record (canonical form): {(0,0), (0,1)}
+  level-2 record (canonical form): {(0,0), (1,-1)}
+  check ok    level 2: the records are exactly {(0,0),v} for v = (1,0), (0,1), (1,1), (1,-1), up to translation
+  check ok    level 2: no record of fewer than 2 stones
+localization done (4.9s, peak memory n/a)
+[opening] b1 = (0,0), x to the right, y upwards; level-2 tests from the level-3 records
+  check ok    the 20 offsets are the symmetry images of (1,-1), (1,0), (2,1), (2,2), orbit sizes [4, 4, 8, 4] (expected [4, 4, 8, 4])
+  for each w1 and adjacent b2: a w2 after which every level-2 test passes
+  w1 (-1,-1): (-1,-1) occupied;  (0,-1) -> (-1,-2);  (1,-1) ->  (-1,0);  (-1,0) -> (-2,-1);   (1,0) ->  (0,-1);  (-1,1) ->  (-2,1);   (0,1) ->  (-1,0);   (1,1) ->  (-1,0);
+  w1  (-1,1): (-1,-1) -> (-2,-2);  (0,-1) -> (-1,-1);  (1,-1) -> (-1,-2);  (-1,0) -> (-2,-1);   (1,0) ->  (0,-1);  (-1,1) occupied;   (0,1) -> (-1,-1);   (1,1) -> (-1,-1);
+  w1  (1,-1): (-1,-1) -> (-2,-2);  (0,-1) ->  (-2,0);  (1,-1) occupied;  (-1,0) ->  (-2,0);   (1,0) -> (-1,-1);  (-1,1) -> (-2,-1);   (0,1) ->  (-1,0);   (1,1) -> (-1,-1);
+  w1   (1,1): (-1,-1) -> (-2,-1);  (0,-1) ->  (-1,0);  (1,-1) -> (-1,-1);  (-1,0) ->  (-2,0);   (1,0) -> (-1,-2);  (-1,1) ->  (-2,0);   (0,1) -> (-2,-1);   (1,1) occupied;
+  w1  (-1,0): (-1,-1) -> (-3,-4);  (0,-1) -> (-1,-2);  (1,-1) -> (-1,-1);  (-1,0) occupied;   (1,0) ->  (0,-2);  (-1,1) -> (-3,-1);   (0,1) -> (-1,-1);   (1,1) -> (-1,-1);
+  w1  (0,-1): (-1,-1) -> (-4,-3);  (0,-1) occupied;  (1,-1) -> (-2,-2);  (-1,0) -> (-2,-1);   (1,0) -> (-1,-1);  (-1,1) ->  (-2,0);   (0,1) ->  (-2,0);   (1,1) ->  (-2,1);
+  w1   (0,1): (-1,-1) -> (-2,-2);  (0,-1) -> (-2,-3);  (1,-1) -> (-2,-1);  (-1,0) -> (-2,-2);   (1,0) -> (-1,-1);  (-1,1) -> (-4,-2);   (0,1) occupied;   (1,1) -> (-2,-3);
+  w1   (1,0): (-1,-1) -> (-2,-2);  (0,-1) -> (-2,-2);  (1,-1) -> (-3,-3);  (-1,0) -> (-3,-2);   (1,0) occupied;  (-1,1) ->  (-2,2);   (0,1) ->  (-2,1);   (1,1) -> (-3,-2);
+  w1 (-2,-1): (-1,-1) -> (-2,-2);  (0,-1) ->  (0,-2);  (1,-1) ->   (0,1);  (-1,0) -> (-1,-1);   (1,0) ->   (2,0);  (-1,1) ->  (-2,2);   (0,1) ->   (1,1);   (1,1) ->   (0,1);
+  w1  (-2,1): (-1,-1) -> (-2,-2);  (0,-1) ->  (1,-1);  (1,-1) ->  (0,-1);  (-1,0) -> (-1,-1);   (1,0) ->   (2,0);  (-1,1) ->  (-2,0);   (0,1) ->   (0,2);   (1,1) ->  (0,-1);
+  w1 (-1,-2): (-1,-1) ->  (-3,0);  (0,-1) -> (-1,-1);  (1,-1) ->  (-1,1);  (-1,0) ->  (-2,0);   (1,0) ->   (1,1);  (-1,1) ->   (0,1);   (0,1) ->   (0,2);   (1,1) ->   (0,1);
+  w1  (-1,2): (-1,-1) ->  (0,-1);  (0,-1) ->  (0,-2);  (1,-1) ->  (0,-1);  (-1,0) ->  (-2,0);   (1,0) ->  (1,-1);  (-1,1) ->  (-3,0);   (0,1) ->  (-1,0);   (1,1) -> (-1,-1);
+  w1  (1,-2): (-1,-1) -> (-2,-2);  (0,-1) -> (-1,-1);  (1,-1) -> (-1,-1);  (-1,0) ->  (-1,1);   (1,0) ->   (0,1);  (-1,1) ->  (-1,0);   (0,1) ->   (0,2);   (1,1) ->  (-1,0);
+  w1   (1,2): (-1,-1) ->  (-1,0);  (0,-1) ->  (0,-2);  (1,-1) ->  (-1,0);  (-1,0) -> (-1,-1);   (1,0) ->  (0,-1);  (-1,1) ->  (-2,2);   (0,1) ->  (-1,1);   (1,1) -> (-1,-1);
+  w1  (2,-1): (-1,-1) ->  (-1,0);  (0,-1) ->  (-1,0);  (1,-1) ->  (-1,1);  (-1,0) ->  (-2,0);   (1,0) ->  (-1,0);  (-1,1) ->  (-1,0);   (0,1) ->  (-1,1);   (1,1) -> (-1,-1);
+  w1   (2,1): (-1,-1) ->  (-1,0);  (0,-1) -> (-1,-1);  (1,-1) ->  (-1,1);  (-1,0) ->  (-2,0);   (1,0) ->  (-1,0);  (-1,1) ->  (-1,0);   (0,1) ->  (-1,0);   (1,1) -> (-1,-1);
+  w1 (-2,-2): (-1,-1) -> (-2,-1);  (0,-1) ->   (1,0);  (1,-1) ->  (0,-1);  (-1,0) ->   (0,1);   (1,0) ->   (2,0);  (-1,1) ->  (-1,0);   (0,1) ->   (0,2);   (1,1) ->   (0,1);
+  w1  (-2,2): (-1,-1) ->  (-1,0);  (0,-1) ->  (0,-2);  (1,-1) ->  (0,-1);  (-1,0) ->  (0,-1);   (1,0) ->   (2,0);  (-1,1) -> (-2,-1);   (0,1) ->   (1,0);   (1,1) ->   (0,1);
+  w1  (2,-2): (-1,-1) ->  (-1,0);  (0,-1) ->  (-1,0);  (1,-1) -> (-1,-2);  (-1,0) ->  (-2,0);   (1,0) ->   (0,1);  (-1,1) ->  (-1,0);   (0,1) ->   (0,2);   (1,1) ->   (0,1);
+  w1   (2,2): (-1,-1) ->  (-1,0);  (0,-1) ->  (0,-2);  (1,-1) ->  (0,-1);  (-1,0) ->  (-2,0);   (1,0) ->  (0,-1);  (-1,1) ->  (-1,0);   (0,1) ->  (-1,0);   (1,1) ->  (-1,0);
+  check ok    opening: (w1, adjacent b2) with F_2({b1,b2},{w1}) = 0 (White has a w2): 152 (expected 152)
+  check ok    opening: (w1, adjacent b2) with F_2({b1,b2},{w1}) = 1: 0 (expected 0)
+    evaluations: F_2 152, F_3 6275, F_4 571099, F_5 9338611;  memo entries: level 2 0, level 3 6935, level 4 623983, level 5 10635024
+  check ok    table of section 5: entries whose w2 makes every level-2 test pass: 30 (expected 30)
+  check ok    table of section 5: entries marked occupied exactly where b2 = w1: 2 (expected 2)
+  check ok    table of section 5: bad entries: 0 (expected 0)
+  non-adjacent b2: no level-2 record lies in {b1,b2} (all records are adjacent pairs, none has one stone), so F_2 = 0 by the lemma
+  check ok    direct check: non-adjacent b2 with max(|x|,|y|) <= 8 and F_2({b1,b2},{}) = 1 (of 280): 0 (expected 0)
+  check ok    control: adjacent b2 with F_2({b1,b2},{}) = 1 when w1 is a pass: 8 (expected 8)
+    evaluations: F_2 440, F_3 6681, F_4 593146, F_5 9723204;  memo entries: level 2 0, level 3 7341, level 4 646030, level 5 11019617
+  opening done (35.0s, peak memory n/a)
+[board] 15x15: ordered pairs (b1, w1) covered by section 7.2
+  fixed pairs: identity 25716, rotations 0 0 0, reflections x->-x 78, diagonal 100, y->-y 78, antidiagonal 100
+  check ok    board: ordered pairs of distinct points: 50400 (expected 50400)
+  check ok    board: covered ordered pairs: 25716 (expected 25716)
+  check ok    board: the covered set is invariant under the 8 symmetries
+  check ok    board: fixed pairs per symmetry 25716, 0, 0, 0, 78, 100, 78, 100 (section 7.2)
+  check ok    board: classes by canonical forms: 3259 (expected 3259)
+  check ok    board: Burnside sum 26072 divisible by 8
+  check ok    board: classes by Burnside's lemma: 3259 (expected 3259)
+elapsed 39.9s, peak memory n/a
+comparison with the record counts of the description (information, not part of the verdict): 22 of 22 agree
+27 checks, 0 failed
+PASS: every check holds. White can keep Black from five with b1..b9 on the infinite board, so N_inf >= 19.

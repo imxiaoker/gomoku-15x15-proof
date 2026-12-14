@@ -1,0 +1,163 @@
+{
+  "audit-compiler": {
+    "wall_s": 1.503466,
+    "cpu_s": 1.53125,
+    "min_free_bytes": 29823586304,
+    "peak_sum_bytes": 970117120,
+    "peak_ws_bytes": 480882688,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 4,
+    "measured_processes": 4
+  },
+  "audit-N15": {
+    "wall_s": 1.750887,
+    "cpu_s": 1.578125,
+    "min_free_bytes": 30706298880,
+    "peak_sum_bytes": 946032640,
+    "peak_ws_bytes": 468795392,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 5,
+    "measured_processes": 5
+  },
+  "audit-H9": {
+    "wall_s": 1.482535,
+    "cpu_s": 1.4375,
+    "min_free_bytes": 30420848640,
+    "peak_sum_bytes": 946114560,
+    "peak_ws_bytes": 468729856,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 5,
+    "measured_processes": 5
+  },
+  "fresh": {
+    "wall_s": 0.875068,
+    "cpu_s": 1.234375,
+    "min_free_bytes": 30338744320,
+    "peak_sum_bytes": 623550464,
+    "peak_ws_bytes": 602476544,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 3,
+    "measured_processes": 3
+  },
+  "upper": {
+    "wall_s": 4.087303,
+    "cpu_s": 4.9375,
+    "min_free_bytes": 29834686464,
+    "peak_sum_bytes": 1447215104,
+    "peak_ws_bytes": 785227776,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 12,
+    "measured_processes": 12
+  },
+  "math": {
+    "wall_s": 1.688053,
+    "cpu_s": 1.59375,
+    "min_free_bytes": 30342471680,
+    "peak_sum_bytes": 951058432,
+    "peak_ws_bytes": 468484096,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 5,
+    "measured_processes": 5
+  },
+  "pilot": {
+    "wall_s": 1.556917,
+    "cpu_s": 1.515625,
+    "min_free_bytes": 30280130560,
+    "peak_sum_bytes": 950996992,
+    "peak_ws_bytes": 468697088,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 5,
+    "measured_processes": 5
+  },
+  "local": {
+    "wall_s": 10.084586,
+    "cpu_s": 10.046875,
+    "min_free_bytes": 30197956608,
+    "peak_sum_bytes": 971464704,
+    "peak_ws_bytes": 468189184,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 19,
+    "measured_processes": 19
+  },
+  "upper-audit": {
+    "wall_s": 1.649995,
+    "cpu_s": 1.609375,
+    "min_free_bytes": 30194917376,
+    "peak_sum_bytes": 948441088,
+    "peak_ws_bytes": 468762624,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 5,
+    "measured_processes": 5
+  },
+  "read-embedded": {
+    "wall_s": 1.769921,
+    "cpu_s": 1.75,
+    "min_free_bytes": 29776248832,
+    "peak_sum_bytes": 1263468544,
+    "peak_ws_bytes": 774262784,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 4,
+    "measured_processes": 4
+  },
+  "base": {
+    "wall_s": 24.898316,
+    "cpu_s": 38.25,
+    "min_free_bytes": 29382496256,
+    "peak_sum_bytes": 1699479552,
+    "peak_ws_bytes": 489930752,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 145,
+    "measured_processes": 138
+  },
+  "scan-base": {
+    "wall_s": 0.067039,
+    "cpu_s": 0.0625,
+    "min_free_bytes": 29638369280,
+    "peak_sum_bytes": 26664960,
+    "peak_ws_bytes": 14635008,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 2,
+    "measured_processes": 2
+  },
+  "scan-classes": {
+    "wall_s": 0.06924,
+    "cpu_s": 0.078125,
+    "min_free_bytes": 30541979648,
+    "peak_sum_bytes": 26742784,
+    "peak_ws_bytes": 14704640,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 2,
+    "measured_processes": 2
+  },
+  "scan-finish": {
+    "wall_s": 0.071379,
+    "cpu_s": 0.078125,
+    "min_free_bytes": 30976970752,
+    "peak_sum_bytes": 26759168,
+    "peak_ws_bytes": 14716928,
+    "returncode": 0,
+    "stop_reason": null,
+    "total_processes": 2,
+    "measured_processes": 2
+  },
+  "source": "2ecbcf85b204cc6a8ffe0b98d1f45e0ec77da533",
+  "full_wall_s": 5179.880363,
+  "wall_s": {
+    "base": 31.643287,
+    "classes": 5125.563383,
+    "finish": 22.334611
+  }
+}

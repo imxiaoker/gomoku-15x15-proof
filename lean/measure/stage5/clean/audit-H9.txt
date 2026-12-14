@@ -1,0 +1,39 @@
+Spec SHA-256 4419be1ce9a9b7bd178016592adeee611db4be79e51c0c5191cf81b71fa9a0ec OK. Source scan OK (86 Lean files, 35 class modules, 35 native calls).
+Classes.H9.checked : Gomoku.GKPC.verifiedCheck (6, 7) Classes.H9.cert = true
+Classes.H9.checked._native.native_decide.ax_1 : @Eq.{1} Bool
+  (@Decidable.decide
+    (@Eq.{1} Bool
+      (Gomoku.GKPC.checkClass
+        (@Prod.mk.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15))))
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15)))) (nat_lit 6)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 14) (instOfNatNat (nat_lit 14)))) (nat_lit 6)))
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15)))) (nat_lit 7)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 14) (instOfNatNat (nat_lit 14)))) (nat_lit 7))))
+        Classes.H9.cert)
+      Bool.true)
+    (instDecidableEqBool
+      (Gomoku.GKPC.checkClass
+        (@Prod.mk.{0, 0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15))))
+          (Fin (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15))))
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15)))) (nat_lit 6)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 14) (instOfNatNat (nat_lit 14)))) (nat_lit 6)))
+          (@OfNat.ofNat.{0} (Fin (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15)))) (nat_lit 7)
+            (@Fin.instOfNat (@OfNat.ofNat.{0} Nat (nat_lit 15) (instOfNatNat (nat_lit 15)))
+              (@Nat.instNeZeroSucc (@OfNat.ofNat.{0} Nat (nat_lit 14) (instOfNatNat (nat_lit 14)))) (nat_lit 7))))
+        Classes.H9.cert)
+      Bool.true))
+  Bool.true
+Project theorems checked: 701 (699 in Gomoku). Computation dependencies: 1.
+Single-class audit only.
+'Classes.H9.checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Classes.H9.checked._native.native_decide.ax_1]
+'Classes.H9.bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Classes.H9.checked._native.native_decide.ax_1]

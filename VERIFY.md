@@ -1,6 +1,8 @@
 # How to check the proof
 
-Run the commands from the top of the repository in `bash` on Linux or macOS, or in Git Bash on Windows. They use `sha256sum` and `cmp`; where `sha256sum` is missing (as on some macOS systems), `shasum -a 256` does the same. Do not redirect checker output with `>` in Windows PowerShell 5.1: it re-encodes the output as UTF-16, and the comparison with the expected files then fails. Times are for one core of a recent desktop CPU.
+These instructions accompany Peixu Yan, *A Formally Verified Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies* (2026).
+
+Start in the archive root unless a section specifies another directory. The conventional checks use Bash on Linux or macOS, or Git Bash on Windows. They require `sha256sum` and `cmp`. Where `sha256sum` is missing, `shasum -a 256` does the same job. Windows PowerShell 5.1 re-encodes redirected output as UTF-16, so avoid `>` there when comparing output byte for byte. The Lean instructions use native Windows PowerShell.
 
 ## The upper bound in one command
 
@@ -8,7 +10,11 @@ Run the commands from the top of the repository in `bash` on Linux or macOS, or 
 python3 tools/verify.py
 ```
 
-This builds the Rust checker if it is not built yet (with `--checker c` it compiles the C checker instead), then does steps 0 to 3 below: it checks `SHA256SUMS`, the roots of the class certificates and that they cover all of White's first moves, runs the checker on the 35 class certificates and compares each output with the expected one, builds the empty-board certificate, checks it, and prints the verdict read from the checker's own output. `--jobs 4` runs up to four checker processes at a time. With the Rust checker and `--jobs 4` the whole run, including building the checker, took 13 minutes in one run and 20 in another on an Intel Core Ultra 9 285H under Windows, with a peak of about 5.4 GB of memory committed by all its processes together in the first (`records/verify-run.json`); slower machines need proportionally more. It needs Python 3.8 or later and, for the default Rust checker, Cargo and a linker; with `--checker c` it needs a C compiler (`gcc` or `cc`) instead. With `--checker python` it stops after the class certificates, since the empty-board step is not practical with CPython. It works the same way on Windows (`python tools\verify.py`). It does not run the test corpus (step 4) or the lower-bound programs (step 5). The script implements none of the rules of the certificate and need not be trusted: besides running a checker and comparing outputs, it checks the file hashes and reads the roots of the class certificates. The steps below do the same by hand.
+The command performs steps 0–3. It builds the Rust checker if necessary, checks `SHA256SUMS` and verifies that the class roots cover every first reply by White. It checks all 35 class certificates, compares each output with the expected one, then builds and checks the empty-board certificate. It prints the verdict from the checker. The script implements no certificate rules and need not be trusted. You can also carry out these steps by hand.
+
+Use Python 3.8 or later. The default Rust checker requires Cargo and a linker. With `--checker c` the script compiles the C checker using `gcc` or `cc`. With `--checker python` it stops after the class certificates because the empty-board step is impractical with CPython. On Windows the command is `python tools\verify.py`.
+
+The option `--jobs 4` allows up to four checker processes at once. Two Windows runs with Rust and four jobs on an Intel Core Ultra 9 285H took 13 and 20 minutes, including the build. In the first run, memory committed by all processes together peaked at about 5.4 GB (see [the run record](records/verify-run.json)). Run the Lean proof, test corpus (step 4) and lower-bound programs (step 5) separately.
 
 ## 0. File integrity
 
@@ -16,27 +22,47 @@ This builds the Rust checker if it is not built yet (with `--checker c` it compi
 sha256sum -c SHA256SUMS
 ```
 
-Every line should end in `OK`. The `.gitattributes` file turns off Git's line-ending conversion for every file and marks the certificates as binary, so a checkout keeps every file byte for byte; the expected outputs end lines in LF only.
+Every line should end in `OK`. The root `.gitattributes` disables line-ending conversion and marks the certificates as binary. The expected outputs use LF line endings.
+
+## The Lean proof of the upper bound
+
+See [lean/README.md](lean/README.md) for the system requirements, installation and full expected output. Use native Windows, PowerShell and 64-bit CPython. Install the Windows toolchain for Lean 4.36.0 with elan before going offline.
+
+```powershell
+elan toolchain install leanprover/lean4:v4.36.0
+```
+
+Keep `lean/` next to `certificates/`. Open PowerShell in `lean/` and run
+
+```powershell
+python tools/reproduce.py
+```
+
+The script builds in a fresh sibling directory and reads the 35 certificates from the archive. With the toolchain installed it needs no network access, third-party Python packages or Mathlib.
+
+A successful run exits with status 0. Look for `upper33 OK` and confirmation of all 35 byte comparisons and dependency checks. The output of `#print axioms upper33` should list exactly `propext`, `Classical.choice` and `Quot.sound` plus 35 computation axioms generated by `native_decide`, one for each class (Sections 4.3–4.4).
+
+The clean rebuild reported in Section 4.3 took about 1 hour 26 minutes on an Intel Core Ultra 9 285H with 16 logical processors and at most 10 classes building at once. The 35 class builds used 11.9 CPU hours in total. These times were measured with an earlier version of the reproduction script, which downloaded and verified the certificates before building. The offline script supplied here builds the same Lean sources from the same certificate bytes and was tested on one class.
 
 ## 1. Build a checker
 
-Any one checker is enough to check the upper bound, but the empty-board certificate of step 3 needs the C or Rust checker; running more than one guards against an error in a single implementation. Choose one and set `CHECK` to its command; the steps below use `$CHECK`.
+One checker suffices for the class certificates. For the empty-board certificate in step 3 choose C or Rust. Running several checkers helps detect an error in one implementation. Set `CHECK` to the command of your choice for the steps below.
 
-C (single file; `-std=gnu11` is needed only by old versions of GCC):
+**C** uses one source file. Only older versions of GCC require `-std=gnu11`.
 
 ```bash
 gcc -std=gnu11 -O2 -o gkpc_check checkers/checker-c/gkpc_check.c
 CHECK=./gkpc_check
 ```
 
-Rust:
+**Rust** builds offline with Cargo.
 
 ```bash
 (cd checkers/checker-3 && cargo build --release --offline --locked)
 CHECK=checkers/checker-3/target/release/gkpc-check3
 ```
 
-Python 3 (tested with 3.12 and 3.13), no build step:
+**Python 3** needs no build step. The checker was tested with 3.12 and 3.13.
 
 ```bash
 CHECK="python3 checkers/checker-py/gkpc_check.py"
@@ -54,15 +80,15 @@ for f in certificates/classes/*.gkpc; do
 done
 ```
 
-All 35 should print `ok`: each output must be identical byte for byte to the expected one, whose last line is `ACCEPT root_bound=b` with b ≤ 31. Per class the Rust checker takes about 10–40 seconds, the C checker 1–4 minutes and the Python checker 1–3.5 hours on an Intel Core Ultra 9 285H; slower machines need proportionally more.
+Expect 35 lines ending in `ok`. Each output must match the expected file byte for byte, with `ACCEPT root_bound=b` on the last line and b ≤ 31. On an Intel Core Ultra 9 285H, checking one class takes about 10–40 seconds in Rust, 1–4 minutes in C and 1–3.5 hours in Python. Slower machines need more time.
 
-Then check what the certificates are about:
+Next check the roots and coverage of the certificates.
 
 ```bash
 python3 tools/class_roots.py --all certificates/classes/*.gkpc
 ```
 
-This prints one line per file and exits with status 0 only if every root is Black H8 plus one White stone, Black to move, and the 35 White stones cover all of White's first moves: the eight symmetries of the board fix H8, and the images of the 35 stones under them must cover each of the 224 empty cells, White's possible replies to H8, with no cell covered by two files. The last line says how many replies each class covers.
+The command prints one line per file. Every root must contain Black H8 and one white stone, with Black to move. The eight symmetries fix H8. Applying them to the 35 white stones must cover all 224 possible replies to H8, with no reply covered by two files. The last line gives the number of replies per class. The command exits with status 0 only if all these checks pass.
 
 ## 3. Build and check the empty-board certificate
 
@@ -71,14 +97,14 @@ python3 tools/whole_board.py empty-board.gkpc certificates/classes/*.gkpc
 sha256sum empty-board.gkpc
 ```
 
-The hash should be `69d4bb6a542f51789fbb139bf46636bbea988e53918635c5da15fcbd02836c0a` (157,296,171 bytes). The script is not trusted. It writes one new root node, Black H8, whose explicit table sends each of White's 224 replies to the class certificate of its class, followed by the nodes of the 35 classes with their references renumbered; it refuses inputs that do not cover all 224 replies exactly once. Whether the result proves anything is decided by the checker:
+Expect `69d4bb6a542f51789fbb139bf46636bbea988e53918635c5da15fcbd02836c0a` for a file of 157,296,171 bytes. The script writes a new root with Black's move H8. Its table maps each of White's 224 replies to the appropriate class certificate. The class nodes follow with renumbered references. The script refuses inputs that fail to cover each reply exactly once. The proof does not rely on this script. Run a checker on the assembled file.
 
 ```bash
 $CHECK empty-board.gkpc > out-empty.txt
 cmp out-empty.txt certificates/expected/empty-board.txt && echo ok
 ```
 
-The Rust checker needs about 10–20 minutes and 5 GB of memory (9 minutes on one performance core of an Intel Core Ultra 9 285H), the C checker about 1 hour and 1.1 GB. The Python checker is not practical on this file; use the C or Rust checker for this step.
+The Rust checker needs about 10–20 minutes and 5 GB of memory (9 minutes on one performance core of an Intel Core Ultra 9 285H). The C checker needs about 1 hour and 1.1 GB. Checking this file in CPython is impractical.
 
 An accepted certificate proves a win from its own root position. Line 3 of the output must therefore begin
 
@@ -94,15 +120,17 @@ that is, the root is the empty board with Black to move, and the last line must 
 python3 tests/compare.py --set all -- $CHECK
 ```
 
-This runs the checker on 1,301 certificates (1,051 generated cases and 250 certificates from real runs) and compares with the expected outputs; see `tests/README.md`.
+The comparison covers 1,301 certificates (1,051 generated cases and 250 from real runs). See [tests/README.md](tests/README.md) for the expected outputs.
 
 `python3 tests/broken_checkers.py` runs six deliberately broken copies of the Python checker on the generated cases and checks that each is caught by at least one of them (a few minutes).
 
 ## 5. Lower bounds (optional)
 
-These programs check the lower bounds of the paper, not the certificates; `tools/verify.py` does not run them. See `lower-bound/README.md` for details.
+Run the [lower-bound programs](lower-bound/README.md) separately. `tools/verify.py` does not invoke them.
 
-**N ≥ 13.** With a compiler that supports OpenMP (without `-fopenmp` the program runs on one core):
+### N ≥ 13 (Appendix D)
+
+Use a compiler with OpenMP support. Omit `-fopenmp` for a single-core run.
 
 ```bash
 gcc -std=gnu11 -O2 -fopenmp -o lb13 lower-bound/lb13.c
@@ -117,9 +145,24 @@ Black wins by ply 11: 0
 strategy violations: 0
 ```
 
-The run takes about 100 seconds on four cores and 8 minutes on one. `./lb13 1` is a control in which White plays without the strategy; it reports Black wins.
+The run takes about 100 seconds on four cores and 8 minutes on one. The control `./lb13 1` reports Black wins when White plays without the strategy.
 
-**N ≥ 19.** With a recent Node.js and a Rust compiler:
+### N ≥ 19 on the infinite board (Section 6.4)
+
+Follow [lower-bound/plane19/README.md](lower-bound/plane19/README.md) for the full PowerShell sequence. Use `g++ -std=c++17 -O3` to build `plane19.cpp`. In a fresh working directory, run the C++ executable and then `plane19.cjs` under Node.js, both with `--dump`. Run `compare.cjs` and `openings.cjs` under Node.js from that same directory. Compare the counts and hashes with [the stored outputs](lower-bound/plane19/output/). The two dumps together take about 145 MB.
+
+For the independent computation, start in `lower-bound/plane19/` on native Windows and run
+
+```powershell
+rustc --edition 2021 -O plane19_verify.rs -o plane19_verify.exe
+.\plane19_verify.exe --threads 4
+```
+
+Expect `27 checks, 0 failed`, a final `PASS:` line and exit status 0. The 22 informational comparisons are separate from that verdict. The recorded output is in [run.out](records/plane19-verify/run.out).
+
+### N ≥ 19 on the 15×15 board (Section 6.5)
+
+From the archive root, use a recent Node.js and a Rust compiler.
 
 ```bash
 cd lower-bound/lb19
@@ -129,4 +172,4 @@ rustc -O lb19_verify.rs -o lb19_verify
 ./lb19_verify
 ```
 
-The three programs end with `PASS: White can prevent Black from winning with nine stones. N >= 19.`, with a record containing `PASS: the alternate construction and all seven adjacent replies passed.`, and with `PASS: N >= 19`. Each takes well under a minute. `./lb19_verify --white-passes-first` is a control in which White's first move is a pass; it ends with a line starting `FAIL:` and exit status 1.
+The first program ends with `PASS: White can prevent Black from winning with nine stones. N >= 19.` The second ends with a record containing `PASS: the alternate construction and all seven adjacent replies passed.` The third ends with `PASS: N >= 19`. Each takes well under a minute. In the control `./lb19_verify --white-passes-first` White passes on the first move. Expect a line beginning with `FAIL:` and exit status 1.

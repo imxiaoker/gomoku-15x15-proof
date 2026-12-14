@@ -1,0 +1,6 @@
+/.lake/
+/data/
+/measure/generated/
+/measure/runs/
+__pycache__/
+*.pyc

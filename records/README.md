@@ -1,15 +1,17 @@
 # Records
 
-Results behind the tables and figures of the paper. None of these files is needed by the checkers; like every file, they are listed in `SHA256SUMS`.
+These files document computations and experiments reported in Peixu Yan, *A Formally Verified Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies* (2026). The checkers run independently of these records. The root `SHA256SUMS` lists every file here.
 
-| File | Contents |
+| Path | Contents |
 |---|---|
-| `class-checks.json` | for each class: certificate hash, size, nodes, root bound, result, the wall-clock time, CPU time and peak memory of the C and Rust checkers on one machine, and the CPU time of the Python checker |
-| `empty-board.json` | the empty-board certificate built by `tools/whole_board.py`: hash, size, root bound, the position of each class inside it, and the C and Rust runs |
-| `mutation-test.json` | the mutation test: 630 edited certificates of nine kinds (per kind, 50 drawn from a pool of 46 leaf certificates, 39 to 46 distinct ones, and 20 of N15), each edit, the hash of the edited file, and the exit status and output of each checker |
-| `cpu-time.json` | CPU time of the search, per class and stage, and the machine: the first search, which gave the bound 35, and the later search that lowered the classes with bound 33 to 31 |
-| `changed-moves.json` | where the final certificates play a different Black move from the guiding strategy tree, per class and in total: the positions, and the occurrences at which a different move is chosen |
-| `lower-bound-19.json` | the runs of the three programs for N ≥ 19 on one machine: program hashes, runtime or compiler, exit status, wall-clock time, peak memory, the CPU time of the JavaScript runs, and the main counts they print |
-| `verify-run.json` | one run of `tools/verify.py` with the Rust checker and four parallel jobs: time, CPU time and memory of all its processes |
+| `class-checks.json` | Per-class certificate hash, size, nodes, root bound and verdict, with wall time, CPU time and peak memory for C and Rust and CPU time for Python |
+| `empty-board.json` | Hash, size and root bound of the certificate built by `tools/whole_board.py`, the position of each class in it and the C and Rust runs |
+| `mutation-test.json` | The edits, hashes, exit statuses and checker outputs for 630 mutations of nine kinds. Each kind includes 50 edits drawn from 46 leaf certificates (39 to 46 distinct ones) and 20 edits of N15 |
+| `cpu-time.json` | Machine and search CPU time by class and stage, covering both the search that gave the bound 35 and the work to lower the class bounds of 33 to 31 |
+| `changed-moves.json` | Positions and occurrences where the certificates choose a different Black move from the guiding tree, by class and in total |
+| `lower-bound-19.json` | The three programs for N ≥ 19 on the 15×15 board (Section 6.5), with hashes, runtime or compiler, exit status, wall time, peak memory, JavaScript CPU time and main counts |
+| [`plane19-verify/`](plane19-verify/) | Output (`run.out`) and Windows working-set samples (`mem.csv`) from the independent infinite-board verifier. See [the program notes](../lower-bound/plane19/README.md) for the checks and the memory counter |
+| [`katagomo-b24/`](katagomo-b24/README.md) | Single forward passes of the KataGomo network on three positions, with raw values, policy probabilities and the Python script. These estimates play no part in the proof |
+| `verify-run.json` | Elapsed time, CPU time and memory for a run of `tools/verify.py` with the Rust checker and four parallel jobs, including all processes |
 
-In `mutation-test.json` the edited files are identified by their SHA-256 and the edit that produced them; the original of the N15 group is `certificates/classes/N15.gkpc`. An accepted mutant is a valid certificate for the root and bound that the checker reports; see the paper for the breakdown.
+In `mutation-test.json` each edited file is identified by its SHA-256 and the edit that produced it. The original of the N15 group is `certificates/classes/N15.gkpc`. An accepted mutant is a valid certificate for the root and bound that the checker reports. The paper gives the breakdown.

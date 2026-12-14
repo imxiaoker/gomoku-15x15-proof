@@ -1,0 +1,15 @@
+R7 supports=1588 rows=2460 max_per_support=4 max_white_size=3 by_size 3[12,16] 4[28,32] 5[8,8] 6[1540,2404]
+W6 unions by size (translations only, anchor fixed) 0 0 36 120 742 13008 78168
+R6 supports=28666 rows=60156 max_per_support=12 max_white_size=7 by_size 3[12,16] 4[514,896] 5[3032,4616] 6[25108,54628]
+W5 unions by size (translations only, anchor fixed) 0 0 36 2064 29850 538432
+R5 supports=107149 rows=815736 max_per_support=308 max_white_size=19 by_size 3[12,16] 4[3411,27584] 5[103726,788136]
+W5 unions 0 0 0 12 3415 126347  tested=129774 retained=42295  by_support_size 3[12,0] 4[3415,344] 5[126347,41951]
+W4 unions 0 0 0 256 22258  tested=22514 retained=5472  by_support_size 3[256,12] 4[22258,5460]
+W3 unions 0 0 10 1668  tested=1678 retained=214  by_support_size 2[10,0] 3[1668,214]
+W2 unions 0 0 34  tested=34 retained=4  by_support_size 2[34,4]
+W1 (1,-1): 7 exceptional B2 replies checked
+W1 (1,0): 7 exceptional B2 replies checked
+W1 (2,1): 8 exceptional B2 replies checked
+W1 (2,2): 8 exceptional B2 replies checked
+W1: 20 sufficient choices under symmetry; 8 adjacent B2 defeat pass in this test
+PASS: checked defense through the ninth black move

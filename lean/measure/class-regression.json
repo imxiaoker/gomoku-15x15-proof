@@ -1,0 +1,322 @@
+{
+  "classes": [
+    {
+      "class": "H9",
+      "cell": 97,
+      "accepted": true,
+      "nodes": 460350,
+      "wall_s": 6732.169,
+      "cpu_s": 5578.077,
+      "peak_KiB": 457596
+    },
+    {
+      "class": "I9",
+      "cell": 98,
+      "accepted": true,
+      "nodes": 299986,
+      "wall_s": 6521.435,
+      "cpu_s": 5294.596,
+      "peak_KiB": 362088
+    },
+    {
+      "class": "H10",
+      "cell": 82,
+      "accepted": true,
+      "nodes": 221240,
+      "wall_s": 1655.746,
+      "cpu_s": 1643.645,
+      "peak_KiB": 283716
+    },
+    {
+      "class": "I10",
+      "cell": 83,
+      "accepted": true,
+      "nodes": 262930,
+      "wall_s": 5068.869,
+      "cpu_s": 3754.607,
+      "peak_KiB": 318276
+    },
+    {
+      "class": "J10",
+      "cell": 84,
+      "accepted": true,
+      "nodes": 255380,
+      "wall_s": 4801.236,
+      "cpu_s": 3669.41,
+      "peak_KiB": 312908
+    },
+    {
+      "class": "H11",
+      "cell": 67,
+      "accepted": true,
+      "nodes": 169089,
+      "wall_s": 5668.836,
+      "cpu_s": 4405.169,
+      "peak_KiB": 262088
+    },
+    {
+      "class": "I11",
+      "cell": 68,
+      "accepted": true,
+      "nodes": 187407,
+      "wall_s": 4631.27,
+      "cpu_s": 3429.045,
+      "peak_KiB": 263736
+    },
+    {
+      "class": "J11",
+      "cell": 69,
+      "accepted": true,
+      "nodes": 321835,
+      "wall_s": 4826.644,
+      "cpu_s": 3576.996,
+      "peak_KiB": 328528
+    },
+    {
+      "class": "K11",
+      "cell": 70,
+      "accepted": true,
+      "nodes": 150381,
+      "wall_s": 4222.905,
+      "cpu_s": 3148.731,
+      "peak_KiB": 245984
+    },
+    {
+      "class": "H12",
+      "cell": 52,
+      "accepted": true,
+      "nodes": 154127,
+      "wall_s": 1434.891,
+      "cpu_s": 1410.716,
+      "peak_KiB": 250480
+    },
+    {
+      "class": "I12",
+      "cell": 53,
+      "accepted": true,
+      "nodes": 168074,
+      "wall_s": 1656.357,
+      "cpu_s": 1642.054,
+      "peak_KiB": 265668
+    },
+    {
+      "class": "J12",
+      "cell": 54,
+      "accepted": true,
+      "nodes": 158732,
+      "wall_s": 1141.785,
+      "cpu_s": 1134.27,
+      "peak_KiB": 250568
+    },
+    {
+      "class": "K12",
+      "cell": 55,
+      "accepted": true,
+      "nodes": 183647,
+      "wall_s": 1383.123,
+      "cpu_s": 1374.323,
+      "peak_KiB": 270408
+    },
+    {
+      "class": "H13",
+      "cell": 37,
+      "accepted": true,
+      "nodes": 171577,
+      "wall_s": 1664.57,
+      "cpu_s": 1652.456,
+      "peak_KiB": 265876
+    },
+    {
+      "class": "I13",
+      "cell": 38,
+      "accepted": true,
+      "nodes": 158661,
+      "wall_s": 1209.343,
+      "cpu_s": 1201.185,
+      "peak_KiB": 252740
+    },
+    {
+      "class": "J13",
+      "cell": 39,
+      "accepted": true,
+      "nodes": 166595,
+      "wall_s": 1117.57,
+      "cpu_s": 1110.297,
+      "peak_KiB": 256888
+    },
+    {
+      "class": "L12",
+      "cell": 56,
+      "accepted": true,
+      "nodes": 151345,
+      "wall_s": 1298.332,
+      "cpu_s": 1266.691,
+      "peak_KiB": 248932
+    },
+    {
+      "class": "K13",
+      "cell": 40,
+      "accepted": true,
+      "nodes": 162458,
+      "wall_s": 1415.047,
+      "cpu_s": 1406.071,
+      "peak_KiB": 253528
+    },
+    {
+      "class": "H14",
+      "cell": 22,
+      "accepted": true,
+      "nodes": 145125,
+      "wall_s": 1466.046,
+      "cpu_s": 1454.799,
+      "peak_KiB": 233688
+    },
+    {
+      "class": "I14",
+      "cell": 23,
+      "accepted": true,
+      "nodes": 163595,
+      "wall_s": 979.561,
+      "cpu_s": 972.87,
+      "peak_KiB": 250864
+    },
+    {
+      "class": "J14",
+      "cell": 24,
+      "accepted": true,
+      "nodes": 153515,
+      "wall_s": 998.082,
+      "cpu_s": 978.405,
+      "peak_KiB": 246188
+    },
+    {
+      "class": "L13",
+      "cell": 41,
+      "accepted": true,
+      "nodes": 147020,
+      "wall_s": 996.257,
+      "cpu_s": 988.967,
+      "peak_KiB": 245776
+    },
+    {
+      "class": "K14",
+      "cell": 25,
+      "accepted": true,
+      "nodes": 155439,
+      "wall_s": 1046.93,
+      "cpu_s": 1014.57,
+      "peak_KiB": 246184
+    },
+    {
+      "class": "H15",
+      "cell": 7,
+      "accepted": true,
+      "nodes": 146208,
+      "wall_s": 853.729,
+      "cpu_s": 851.748,
+      "peak_KiB": 234920
+    },
+    {
+      "class": "I15",
+      "cell": 8,
+      "accepted": true,
+      "nodes": 150592,
+      "wall_s": 990.128,
+      "cpu_s": 958.679,
+      "peak_KiB": 241536
+    },
+    {
+      "class": "J15",
+      "cell": 9,
+      "accepted": true,
+      "nodes": 140075,
+      "wall_s": 987.165,
+      "cpu_s": 956.683,
+      "peak_KiB": 234576
+    },
+    {
+      "class": "L14",
+      "cell": 26,
+      "accepted": true,
+      "nodes": 138724,
+      "wall_s": 1056.962,
+      "cpu_s": 1030.271,
+      "peak_KiB": 235248
+    },
+    {
+      "class": "K15",
+      "cell": 10,
+      "accepted": true,
+      "nodes": 147084,
+      "wall_s": 891.141,
+      "cpu_s": 886.45,
+      "peak_KiB": 239232
+    },
+    {
+      "class": "M14",
+      "cell": 27,
+      "accepted": true,
+      "nodes": 140191,
+      "wall_s": 1001.719,
+      "cpu_s": 971.102,
+      "peak_KiB": 235012
+    },
+    {
+      "class": "L15",
+      "cell": 11,
+      "accepted": true,
+      "nodes": 146951,
+      "wall_s": 852.086,
+      "cpu_s": 833.75,
+      "peak_KiB": 237304
+    },
+    {
+      "class": "N14",
+      "cell": 28,
+      "accepted": true,
+      "nodes": 134753,
+      "wall_s": 1024.857,
+      "cpu_s": 1019.785,
+      "peak_KiB": 232868
+    },
+    {
+      "class": "M15",
+      "cell": 12,
+      "accepted": true,
+      "nodes": 131820,
+      "wall_s": 778.12,
+      "cpu_s": 776.171,
+      "peak_KiB": 230272
+    },
+    {
+      "class": "N15",
+      "cell": 13,
+      "accepted": true,
+      "nodes": 117985,
+      "wall_s": 796.975,
+      "cpu_s": 791.929,
+      "peak_KiB": 219300
+    },
+    {
+      "class": "O15",
+      "cell": 14,
+      "accepted": true,
+      "nodes": 130472,
+      "wall_s": 768.327,
+      "cpu_s": 766.716,
+      "peak_KiB": 224580
+    },
+    {
+      "class": "M13",
+      "cell": 42,
+      "accepted": true,
+      "nodes": 149693,
+      "wall_s": 1319.019,
+      "cpu_s": 1286.275,
+      "peak_KiB": 243848
+    }
+  ],
+  "accepted": 35,
+  "max_peak_KiB": 457596,
+  "cpu_s": 63237.509
+}

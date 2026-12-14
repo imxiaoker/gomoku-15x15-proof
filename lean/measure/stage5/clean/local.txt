@@ -1,0 +1,8 @@
+Spec SHA-256 4419be1ce9a9b7bd178016592adeee611db4be79e51c0c5191cf81b71fa9a0ec OK. Source scan OK (86 Lean files, 35 class modules, 35 native calls).
+CheckGKPC declarations: 6, local theorems checked: 0 []
+ReadGKPC declarations: 4, local theorems checked: 0 []
+ScanRate declarations: 10, local theorems checked: 0 []
+LayerRate declarations: 8, local theorems checked: 0 []
+tools.Scan declarations: 1, local theorems checked: 0 []
+tools.Audit declarations: 1, local theorems checked: 1 [openingLive]
+tools.ReadEmbedded declarations: 5, local theorems checked: 0 []
