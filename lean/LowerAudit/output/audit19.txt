@@ -1,0 +1,10 @@
+Lower19.checked : Lower19.verified19 LB.table3 = true
+Lower19.checked._native.native_decide.ax_1 : @Eq.{1} Bool
+  (@Decidable.decide (@Eq.{1} Bool (LB.check19 LB.table3) Bool.true)
+    (instDecidableEqBool (LB.check19 LB.table3) Bool.true))
+  Bool.true
+Project theorems: 654. Constructor tags: 4. Computation results: 1.
+lower19 and lower19_all verified with one computation result.
+'Lower19.sound19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'lower19' depends on axioms: [propext, Classical.choice, Quot.sound, Lower19.checked._native.native_decide.ax_1]
+'lower19_all' depends on axioms: [propext, Classical.choice, Quot.sound, Lower19.checked._native.native_decide.ax_1]

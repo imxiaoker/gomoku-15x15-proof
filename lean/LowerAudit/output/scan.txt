@@ -1,0 +1,3 @@
+Spec SHA-256 4419be1ce9a9b7bd178016592adeee611db4be79e51c0c5191cf81b71fa9a0ec OK. v2.1 lock OK.
+135 Lean files (86 original, 49 added).
+35 original class templates, 1 lower entry, 36 native calls. PASS

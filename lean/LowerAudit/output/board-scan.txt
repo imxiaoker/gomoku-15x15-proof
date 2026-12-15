@@ -1,0 +1,4 @@
+Lower19/BoardSpec.lean SHA-256 efa90b23aca5f091f14cfdd326e42fed8ec2483d2e297c1374d43502c53a4493
+Spec SHA-256 4419be1ce9a9b7bd178016592adeee611db4be79e51c0c5191cf81b71fa9a0ec OK. v2.1 lock OK.
+140 Lean files (86 original, 54 added).
+35 original class templates, 1 lower entry, 36 native calls. PASS

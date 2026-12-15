@@ -1,14 +1,13 @@
-# Audit of the 33-ply upper bound
+# Audit of the 19-ply lower bound and 33-ply upper bound
 
-The conclusion is `upper33 : Gomoku.Upper33`. The table below uses the section,
-definition and lemma numbers of the English v2.1 paper, *A Formally
-Verified Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies*. Some comments in the unchanged Lean files refer to earlier
-numbering. Use this table for v2.1.
+The tables use the section, definition and lemma numbers of the English
+v2.2 paper, *A Formally Verified Proof That Black Wins 15×15 Freestyle
+Gomoku Within 33 Plies*. The upper conclusion is `upper33 : Gomoku.Upper33`.
+The joint theorem is `bounds19_33 : Lower19.Bounds19_33`.
 
-Comments in the unchanged Lean files that cite paper numbers use an earlier
-numbering. They correspond to v2.1 as follows.
+Use this correspondence for references in the Lean comments.
 
-| File and comment | v2.1 |
+| File and comment | v2.2 |
 | --- | --- |
 | `Gomoku/VCF.lean`: §4.1, Definition 4 | §3.3, Definition 4 |
 | `Gomoku/VCF.lean`: Appendix A, Lemma 17 | Appendix A.2, Lemma 18 |
@@ -46,7 +45,7 @@ It checks the computation axiom's name, module and type, the proof of
 tests precisely which proposition the native evaluation supplied.
 Replaying the audit alone does not recompute the native results.
 
-## English v2.1 paper and Lean declarations
+## English v2.2 paper and Lean declarations
 
 Names omit the prefixes `Gomoku.` and `Gomoku.GKPC.` where unambiguous.
 For example, N15 has zero-based row and column `(0, 13)`. Its
@@ -99,6 +98,19 @@ then derives `∃ d, d ≤ 31 ∧ BW (classRoot (0, 13)) d`.
 | §4.2 and Appendix B | `classTest_ok`, `checkClass_sound` and `verifiedCheck_sound` check black H8, white `w`, Black to move and a root bound at most 31. `verifiedClass_bound` concludes the class bound. |
 | §4.3 | [Embed](Bench/Embed.lean) embeds the bytes. Each [class module](Classes/) supplies one `checked` and derives `bound`. [ReadEmbedded](tools/ReadEmbedded.lean) exports the constants for comparison after the build. |
 | §4.4, Theorem 7 | [Upper](Upper.lean) checks the literal table against `reps` and applies `upper33_of_classes`. Adding the opening pair of moves gives `2 + 31 = 33`. |
+
+### Lower bound and joint theorem
+
+| Paper | Lean declarations and checks |
+| --- | --- |
+| §6.6, Theorem 8 | [BoardSpec](Lower19/BoardSpec.lean) defines ordinary and Maker–Breaker play on any subset of ℤ². [BoardResult](Lower19/BoardResult.lean) derives `lower19_mb`, `lower19_board` and `lower19_plane` from the same checked defence. |
+| §6.6, 15×15 board | [Result19](Lower19/Result19.lean) proves `lower19` and `lower19_all`. [Square15](Lower19/Square15.lean) proves `Lower19.Square15.empty_iff` for every budget with no computation axiom. |
+| §6.6, computation | [Audit19](LowerAudit/Audit19.lean) checks the type of the single lower computation axiom and the theorem dependencies. [AuditBoard](LowerAudit/AuditBoard.lean) checks the board statements and their dependencies. |
+| §6.6, combined bounds | [Joint](Bounds19/Joint.lean) combines `lower19_all` and `upper33`. [AuditJoint](LowerAudit/AuditJoint.lean) checks all 36 distinct computation axioms and the joint conclusion. |
+
+See the [reproduction commands](README.md#lower-bound-and-joint-theorem)
+and the recorded [lower](LowerAudit/output/audit19.txt),
+[board](LowerAudit/output/board.txt) and [joint](LowerAudit/output/auditJoint.txt) audits.
 
 ### Scope of the comparison
 

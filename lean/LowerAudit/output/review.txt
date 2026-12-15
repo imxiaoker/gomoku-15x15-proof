@@ -1,0 +1,17 @@
+R7 2460 4be6ad061635313f6ef1b787c2245198cb50797e8974e29fc6ab348520e56910 exact match
+R7 antichain OK, original=2460, derived=0, total=2460
+R6 60156 69662642ea62045b792156bd882f4b385a2aac5a98be921c1a8cd678d8cdb754 exact match
+R6 antichain OK, original=2460, derived=57696, total=60156
+R5 815736 41fc6c36f53590a9668f14eed576dde61e45b0b8daeee3168e609d40c3ee4bfd exact match
+R5 antichain OK, original=5528, derived=810208, total=815736
+W5 42295 4780dd4cf78bd98b53d6a5104882b9c7f6f5624c1613fe249c10c438c19b5c3f exact match
+W5 reverse W=empty records=42295 nonemptyE=0 open=211131 occupied=1376 occupiedGeometryOnly=209755 leaves=42295 cache=0
+W4 5472 99eb1f6d5d6af2015180143fcfd2a586d175527afd73fd13ddf8d9a697c0c588 exact match
+W4 reverse W=empty records=5472 nonemptyE=0 open=21876 occupied=36 occupiedGeometryOnly=21840 leaves=436507 cache=0
+W3 214 ebb6ef401aab542d8f7458be6667798d919da0002730734dcc0edb79b543b77d exact match
+W3 reverse W=empty records=214 nonemptyE=0 open=642 occupied=0 occupiedGeometryOnly=642 leaves=1680228 cache=14743
+W2 4 1b7deaeb68a29fc54ee0b422e21f2e1831bdcb233db53e18f8f64fd812fc876a exact match
+W2 reverse W=empty records=4 nonemptyE=0 open=8 occupied=0 occupiedGeometryOnly=8 leaves=15946990 cache=137394
+opening 20 8b4fffc87f4d98fefbc6e68c12544707e4006d25034080d725474a1b3d8a00fe exact match
+PASS
+{"WallSeconds":419.06158819999996,"CpuSeconds":400.421875,"PeakWorkingSetBytes":1321623552,"ExitCode":0}

@@ -2,7 +2,7 @@
 
 The section numbers refer to Peixu Yan, *A Formally Verified Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies* (2026).
 
-Let N be the least number of plies within which Black can force five in a row on the 15×15 board. Section 6 gives two computations for N ≥ 19. Appendix D gives a hand proof of N ≥ 13.
+Let N be the least number of plies within which Black can force five in a row on the 15×15 board. The [Lean proof of N ≥ 19](../lean/README.md#lower-bound-and-joint-theorem) is in `lean/` (Section 6.6). It covers every subset of ℤ², the full plane and Maker–Breaker play. The programs here cross-check the computations in Sections 6.4 and 6.5. Within each group the programs share the same mathematical reduction, so agreement among them does not test that reduction. The Lean proof in Section 6.6 checks the reduction for the infinite board. The reduction in Section 6.5 has not been formalized. The Lean build uses none of these programs' output. Appendix D gives a hand proof of N ≥ 13.
 
 ## N ≥ 19 on the infinite board and its subsets
 
@@ -36,7 +36,7 @@ For the control, `./lb13 1 35` (only Black's first stone at H8) reports 55,944 p
 
 ## N ≥ 19 by a second computation on the 15×15 board
 
-Section 6.5 of the paper proves that on the 15×15 board White can keep Black from completing five with any of its first nine stones, that is, up to ply 17, so N ≥ 19. White's moves 6 to 8 are replaced by finitely many requirements on the position after White's fifth move, and the first five moves are decided exhaustively. The computation is part of the proof and produces no certificate. The three programs below need no input files or third-party packages. The second JavaScript program constructs smaller requirement families. Its agreement with the others concerns the counts of failing sets.
+Section 6.5 of the paper proves that on the 15×15 board White can keep Black from completing five with any of its first nine stones, that is, up to ply 17, so N ≥ 19. White's moves 6 to 8 are replaced by finitely many requirements on the position after White's fifth move, and the first five moves are decided exhaustively. This computation is part of the second, unformalized proof in Section 6.5 and produces no certificate. The Lean proof does not use it. The three programs below need no input files or third-party packages. The second JavaScript program constructs smaller requirement families. Its agreement with the others concerns the counts of failing sets.
 
 | File | Contents |
 |---|---|

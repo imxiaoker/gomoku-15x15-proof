@@ -1,0 +1,7 @@
+Command: leanchecker --fresh -v Bounds19.Joint
+Exit code: 0
+Wall time: 100.4 seconds
+Peak working set: 917,618,688 bytes
+
+Output
+replaying Bounds19.Joint with --fresh

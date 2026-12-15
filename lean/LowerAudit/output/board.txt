@@ -1,0 +1,19 @@
+Lower19.checked : verified19 LB.table3 = true
+Lower19.checked._native.native_decide.ax_1 : @Eq.{1} Bool
+  (@Decidable.decide (@Eq.{1} Bool (LB.check19 LB.table3) Bool.true)
+    (instDecidableEqBool (LB.check19 LB.table3) Bool.true))
+  Bool.true
+Lower19.BoardSpec: checked 44 declarations
+Lower19.BoardTransfer: checked 10 declarations
+Lower19.Square15: checked 96 declarations
+Lower19.BoardResult: checked 4 declarations
+'lower19_mb' depends on axioms: [propext, Classical.choice, Quot.sound, Lower19.checked._native.native_decide.ax_1]
+'lower19_board' depends on axioms: [propext, Classical.choice, Quot.sound, Lower19.checked._native.native_decide.ax_1]
+'lower19_plane' depends on axioms: [propext, Classical.choice, Quot.sound, Lower19.checked._native.native_decide.ax_1]
+'Lower19.BWB.toMB' depends on axioms: [propext, Quot.sound]
+'Lower19.full_draw' depends on axioms: [propext, Quot.sound]
+'Lower19.transfer_mb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lower19.Square15.Represents.bw_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lower19.Square15.toPosition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lower19.Square15.fromPosition_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lower19.Square15.empty_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

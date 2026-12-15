@@ -1,0 +1,61 @@
+Upper modules used by Bounds19.Joint
+
+Source commit: 2ecbcf85b204cc6a8ffe0b98d1f45e0ec77da533
+Build: stage 5 clean Windows build of the 35 classes and Upper, Lean 4.36.0
+Build record: measure/stage5/clean/build.json
+The joint proof and audit reused Upper.olean, ClassAudit.olean and their
+dependencies from this build. The 35 native evaluations were not rerun.
+
+Readback and comparison
+
+With LEAN_PATH pointing to the compiled upper library, run from the upper
+source root with a new destination directory.
+
+lean --run tools/ReadEmbedded.lean readback
+
+ReadEmbedded reads the certificate constants from the compiled modules.
+For each exported file, the SHA-256 digest matched certificates.sha256
+and the bytes matched the corresponding file in certificates/classes/
+of the public data package at commit e1469af65550e02cf8c33952da053e2995d0d963.
+
+Files compared: 35
+Total bytes: 151,058,618
+SHA-256 matches: 35/35
+Byte-for-byte matches: 35/35
+
+ReadEmbedded output
+H9 10312305 bytes
+I9 7449220 bytes
+H10 4894267 bytes
+I10 5857173 bytes
+J10 5750738 bytes
+H11 4245891 bytes
+I11 4340176 bytes
+J11 6301893 bytes
+K11 3851462 bytes
+H12 3971504 bytes
+I12 4372806 bytes
+J12 3961354 bytes
+K12 4559794 bytes
+L12 3892336 bytes
+H13 4378498 bytes
+I13 4069312 bytes
+J13 4149683 bytes
+K13 4040167 bytes
+L13 3811495 bytes
+M13 3762993 bytes
+H14 3538937 bytes
+I14 3999014 bytes
+J14 3815322 bytes
+K14 3884849 bytes
+L14 3506973 bytes
+M14 3485998 bytes
+N14 3368936 bytes
+H15 3519850 bytes
+I15 3710178 bytes
+J15 3542675 bytes
+K15 3639288 bytes
+L15 3556919 bytes
+M15 3304126 bytes
+N15 3035273 bytes
+O15 3177213 bytes

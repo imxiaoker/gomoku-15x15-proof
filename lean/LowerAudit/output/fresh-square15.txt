@@ -1,0 +1,7 @@
+Command: leanchecker --fresh -v Lower19.Square15
+Exit code: 0
+Wall time: 82.047 seconds
+Peak working set: 769,925,120 bytes
+
+Output
+replaying Lower19.Square15 with --fresh

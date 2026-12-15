@@ -1,6 +1,6 @@
 # Records
 
-These files document computations and experiments reported in Peixu Yan, *A Formally Verified Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies* (2026). The checkers run independently of these records. The root `SHA256SUMS` lists every file here.
+These files document computations and experiments reported in Peixu Yan, *A Formally Verified Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies* (2026). The checkers run independently of these records. The Lean lower-bound records are in [`lean/LowerAudit/output/`](../lean/LowerAudit/output/README.md). The root `SHA256SUMS` lists every file here.
 
 | Path | Contents |
 |---|---|

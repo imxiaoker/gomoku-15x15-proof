@@ -1,0 +1,82 @@
+{
+  "sequentialTypeChecks": {
+    "M1": {
+      "Phase": "M1",
+      "Modules": 1,
+      "WallSeconds": 0.40522579999999997,
+      "PeakBytes": 256954368
+    },
+    "M2": {
+      "Phase": "M2",
+      "Modules": 10,
+      "WallSeconds": 7.5658376,
+      "PeakBytes": 451399680
+    },
+    "M3": {
+      "Phase": "M3",
+      "Modules": 12,
+      "WallSeconds": 8.4220176,
+      "PeakBytes": 450478080
+    },
+    "M4": {
+      "Phase": "M4",
+      "Modules": 18,
+      "WallSeconds": 12.5438973,
+      "PeakBytes": 465297408
+    }
+  },
+  "checks": {
+    "leanResult19": {
+      "WallSeconds": 437.64679709999996,
+      "CpuSeconds": 415.140625,
+      "PeakWorkingSetBytes": 1731735552,
+      "Exit": 0
+    },
+    "lakeResult19": {
+      "LakeWallSeconds": 439.12084169999997,
+      "Exit": 0
+    },
+    "joint": {
+      "WallSeconds": 0.9053236,
+      "PeakWorkingSetBytes": 562675712,
+      "CpuSeconds": 0.875,
+      "Exit": 0
+    },
+    "audit19": {
+      "WallSeconds": 1.7595873,
+      "PeakWorkingSetBytes": 588701696,
+      "CpuSeconds": 1.78125,
+      "Exit": 0
+    },
+    "auditJoint": {
+      "WallSeconds": 1.5580676,
+      "PeakWorkingSetBytes": 572178432,
+      "CpuSeconds": 1.46875,
+      "Exit": 0
+    },
+    "upperAudit": {
+      "WallSeconds": 1.2851605,
+      "PeakWorkingSetBytes": 445321216,
+      "CpuSeconds": 1.0625,
+      "Exit": 0
+    },
+    "replayJoint": {
+      "WallSeconds": 100.4412249,
+      "PeakWorkingSetBytes": 917618688,
+      "CpuSeconds": 94.9375,
+      "Exit": 0
+    },
+    "replayBoard": {
+      "WallSeconds": 83.769904,
+      "PeakWorkingSetBytes": 777560064,
+      "CpuSeconds": 81.25,
+      "Exit": 0
+    },
+    "replaySquare15": {
+      "WallSeconds": 82.04687539999999,
+      "PeakWorkingSetBytes": 769925120,
+      "CpuSeconds": 79.765625,
+      "Exit": 0
+    }
+  }
+}

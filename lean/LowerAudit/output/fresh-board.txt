@@ -1,0 +1,7 @@
+Command: leanchecker --fresh -v Lower19.BoardResult
+Exit code: 0
+Wall time: 83.770 seconds
+Peak working set: 777,560,064 bytes
+
+Output
+replaying Lower19.BoardResult with --fresh

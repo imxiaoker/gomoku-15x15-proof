@@ -1,0 +1,31 @@
+0 ms  raw rows=2620 supports=1724
+16 ms  R7 rows=2460 supports=1588
+3158 ms  R6 rows=60156 supports=28666
+356736 ms  R5 rows=815736 supports=107149
+363139 ms  W5 s=3 tested=129774
+381854 ms  W5 records=42295 short=344 leaves=129774 cache=0
+382510 ms  W4 s=3 tested=22514
+395142 ms  W4 records=5472 short=12 leaves=839602 cache=0
+395268 ms  W3 s=2 tested=1678
+403765 ms  W3 records=214 short=0 leaves=3383806 cache=33506
+403779 ms  W2 s=2 tested=34
+470364 ms  W2 records=4 short=0 leaves=35206387 cache=280804
+476478 ms  w1=(1, -1) b2=(-1, -1) w2=(-2, -2) OK
+480254 ms  w1=(1, -1) b2=(0, -1) w2=(0, -2) OK
+487414 ms  w1=(1, -1) b2=(-1, 0) w2=(-2, 0) OK
+491390 ms  w1=(1, -1) b2=(1, 0) w2=(2, 0) OK
+494030 ms  w1=(1, -1) b2=(-1, 1) w2=(0, 1) OK
+499208 ms  w1=(1, -1) b2=(0, 1) w2=(0, 2) OK
+506239 ms  w1=(1, -1) b2=(1, 1) w2=(2, 2) OK
+576603 ms  diagnostic 16/152
+638459 ms  diagnostic 32/152
+703052 ms  diagnostic 48/152
+762150 ms  diagnostic 64/152
+820966 ms  diagnostic 80/152
+870623 ms  diagnostic 96/152
+929487 ms  diagnostic 112/152
+972029 ms  diagnostic 128/152
+1019213 ms  diagnostic 144/152
+1040231 ms  w1=20 table3=30 adjacent=152 all passed
+1040922 ms  PASS
+{"WallSeconds":1041.6978499,"CpuSeconds":983.515625,"PeakWorkingSetBytes":1321836544,"ExitCode":0}

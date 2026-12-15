@@ -1,10 +1,10 @@
 # A Formally Verified Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies
 
-This archive contains the certificates, Lean proof, checkers, lower-bound programs and records for the paper by Peixu Yan, *A Formally Verified Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies* (2026).
+This archive contains the certificates, Lean proofs, checkers, lower-bound programs and records for the paper by Peixu Yan, *A Formally Verified Proof That Black Wins 15×15 Freestyle Gomoku Within 33 Plies* (2026).
 
-**Theorem.** In freestyle gomoku on the 15×15 board (five or more in a row wins, no forbidden moves, no opening restrictions), Black, moving first, can force a win within 33 plies against every defence, that is, with Black's 17th stone at the latest.
+**Upper bound.** In freestyle gomoku on the 15×15 board (five or more in a row wins, no forbidden moves, no opening restrictions), Black, moving first, can force a win within 33 plies against every defence, that is, with Black's 17th stone at the latest.
 
-On every board that is a subset of the infinite square lattice, including the 15×15 board and the lattice itself, White can play so that none of Black's first nine stones completes five, even if White's own fives do not count (Section 6). Black plays only on odd plies. Preventing a win through ply 17 therefore gives **N ≥ 19**, where N is the least number of plies within which Black can force a win. On the 15×15 board, **19 ≤ N ≤ 33**. The exact minimum remains open. Appendix D also gives a hand proof that White can prevent a five through ply 11.
+**Lower bound.** On every board that is a subset of the infinite square lattice, including the 15×15 board and the lattice itself, White can play so that none of Black's first nine stones completes five, even if White's own fives do not count (Section 6). Black plays only on odd plies. Preventing a win through ply 17 therefore gives **N ≥ 19**, where N is the least number of plies within which Black can force a win. On the 15×15 board, **19 ≤ N ≤ 33**. The exact minimum remains open. Appendix D also gives a hand proof that White can prevent a five through ply 11.
 
 Black opens at H8. The eight symmetries of the board divide White's 224 replies into 35 classes. Each class has a certificate in the GKPC v1.1 format that proves a win in at most 31 further plies. A certificate is a graph in which several lines of play may reach the same node. Every White reply is answered explicitly or covered by one of four rules.
 
@@ -14,7 +14,7 @@ Black opens at H8. The eight symmetries of the board divide White's 224 replies 
 |---|---|
 | `certificates/classes/` | 35 class certificates, one for each class of White's first reply (151 MB in all) |
 | `certificates/expected/` | Seven lines of checker output for each class certificate and for the empty-board certificate |
-| [`lean/`](lean/README.md) | Lean 4 specification, checker, soundness proof, class proofs, main theorem, audits and offline reproduction script (Section 4) |
+| [`lean/`](lean/README.md) | Lean 4 specifications, upper and lower proofs, joint theorem, audits and offline reproduction scripts (Sections 4 and 6.6) |
 | `checkers/checker-c/` | C checker (one source file, standard library only) |
 | `checkers/checker-py/` | Python 3 checker (one source file, standard library only) |
 | `checkers/checker-3/` | Rust checker (standard library only), with its own test certificates and predicted outcomes |
@@ -36,7 +36,23 @@ Black opens at H8. The eight symmetries of the board divide White's 224 replies 
 
 ## Checking the proof
 
-[VERIFY.md](VERIFY.md) gives both ways to check the upper bound. To reproduce the Lean proof on native Windows, follow [lean/README.md](lean/README.md). For a conventional check, run `python3 tools/verify.py` from the archive root with Python 3.8 or later, Cargo and a linker, or use `--checker c` with a C compiler. The test corpus and [lower-bound programs](lower-bound/README.md) run separately.
+[VERIFY.md](VERIFY.md) describes the Lean proofs of both bounds and the conventional checks. The [Lean instructions](lean/README.md) give the theorem statements, rule files and audits.
+
+### Lean lower bound (Section 6.6)
+
+With 64-bit CPython and the Windows release of Lean 4.36.0 installed, open PowerShell in `lean/` and run
+
+```powershell
+python -B tools/reproduce_lower.py --out ../../lower-build
+```
+
+Choose a new output directory outside the archive. This runs offline without certificates. It checks the defence on arbitrary subsets of ℤ², including the full plane, for ordinary and Maker–Breaker play. On an Intel Core Ultra 9 285H, the native evaluation took 436.5 seconds (437 seconds in the paper). The Lean process compiling `Lower19.Result19` reached a peak working set of 1.73 GB (1,731,735,552 bytes), with 1 GB = 10⁹ bytes. Compilation and audits take additional time. See [the recorded measurements](lean/LowerAudit/output/README.md).
+
+[The joint theorem](lean/Bounds19/Joint.lean) combines the two bounds on the 15×15 board. With both builds available, follow [the joint audit instructions](lean/README.md#check-the-joint-theorem) to reuse their results.
+
+### Conventional upper-bound checks
+
+For a conventional check, run `python3 tools/verify.py` from the archive root with Python 3.8 or later, Cargo and a linker, or use `--checker c` with a C compiler. The test corpus and [lower-bound programs](lower-bound/README.md) run separately.
 
 ### What the proof depends on
 
@@ -48,15 +64,15 @@ The trusted base for the Lean proof of the upper bound has three layers (Section
 
 The alternative route uses the rules document and the conventional checkers in C, Python and Rust, without Lean (Section 4.5). It depends on the soundness argument, the implementation of the checker you run, its toolchain and the machine. All three checkers accepted the class certificates. C and Rust also checked the assembled empty-board certificate.
 
-The lower bound N ≥ 19 depends on the mathematical reduction in Section 6 and the programs that decide the resulting finite statement. It has no Lean formalization. The search programs, the rv2 tree and the assembly scripts lie outside the trusted base.
+For the lower bound, also read [BoardSpec.lean](lean/Lower19/BoardSpec.lean). [Square15.lean](lean/Lower19/Square15.lean) proves that the two ordinary rules agree on the 15×15 board at every ply budget. The five lower-bound theorems share one computation axiom. The joint theorem uses the three standard axioms and all 36 computation axioms. The lower-bound programs outside `lean/` serve as cross-checks. The search programs, the rv2 tree and the assembly scripts lie outside the trusted base.
 
 ## The rv2 tree
 
 The search used the strategy tree published with [rv2](https://github.com/MaximRud/rv2). Its author published it without a licence. The archive omits the tree, and verification does not require it. The file `gomoku.json` used in the search had SHA-256 `aaae32144f8445d12ac643e2d42ee7448b0dc671bf3997ef286b1eb185b08afe`.
 
-## Use of AI tools
+## Responsibility
 
-The programs of this work, including the search programs, the checkers, the Lean formalization and the lower-bound programs, were written with the assistance of AI coding agents. AI tools were also used in reviewing an early version of the rules document and in translating the paper into Chinese. The author directed the work, fixed the rules and the checks, checked the results reported here and takes responsibility for the entire content.
+The author directed the work, fixed the rules and the checks, checked the results reported here and takes responsibility for the entire content.
 
 ## Licences
 
