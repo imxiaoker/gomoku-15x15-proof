@@ -80,4 +80,4 @@ The [MIT licence](LICENSE) covers the code in `lean/`, `checkers/`, `tools/` and
 
 ## Contact
 
-Peixu Yan, School of Big Data, Jiangxi Institute of Fashion Technology, Nanchang, China. yan@xiaoker.cn
+yan@xiaoker.cn
